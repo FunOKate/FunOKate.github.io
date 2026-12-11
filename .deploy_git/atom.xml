@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Kate Kuo</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://howkate.gitee.io/myblog/</id>
+  <link href="https://howkate.gitee.io/myblog/" rel="alternate"/>
+  <link href="https://howkate.gitee.io/myblog/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Kate Kuo</rights>
+  <title>AutoKate 生活智慧</title>
+  <updated>2026-12-11T08:34:40.218Z</updated>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <category term="agile" scheme="https://howkate.gitee.io/myblog/tags/agile/"/>
+    <category term="PMP" scheme="https://howkate.gitee.io/myblog/tags/PMP/"/>
+    <category term="AI-Engineer" scheme="https://howkate.gitee.io/myblog/tags/AI-Engineer/"/>
+    <content>
+      <![CDATA[<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">aleart（” <span class="title class_">Hello</span> <span class="title class_">World</span>“）</span><br><span class="line"></span><br></pre></td></tr></table></figure><p>以下詢問依據我個人狀況能夠改編職能強化的說名：<br>Q1:你前面提到的最小可跑程式碼骨架，前置三件事（缺一不可）是不是一定要，如果 OpenCode能切換不同模型，我是不是一定要下載 ollama ，<br>擔心我的 PC 筆電跑不動， 我曾經有安裝 LMStudio ， 用比較小的參數來用它。 是否可以在LM-Studio  環境裡用它可瘦身加大效率。 </p><ol><li>裝 Ollama 並執行 ollama pull qwen2.5:7b 與 ollama pull nomic-embed-text 15</li><li>瀏覽器開 <a href="http://localhost:11434/">http://localhost:11434</a> 看到 “Ollama is running” 16 </li><li>pip install langchain langchain-ollama langchain-chroma langchain-text-splitters chromadb</li></ol><hr><p>Q2:我研究知識寫筆記的習慣，與RAG 切割應用關聯,能否直接改良？<br>我經常用到情境，與企業各端點作業，不會寫程式的員工，他們閱讀資料及寫筆記的習慣，與這個雷同，初步KM 累積的分類，來自於筆記。<br>我經常用 everything 工具查檔名及存放路徑，而檔名與路徑，是平時啃資料讀書時累積出來來的筆記，我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄 copy存成 .txt 檔，<br>等我讀懂部分主題，就會結構化的存成 .md 檔，有時檔名上面會寫狀態，例如 什麼是？/抓拍抄 / 初識 /已消化/已發布/已分享/有改寫等，它寫在 YAML裡面的 Status, 其他還有的重點分類 如<br>keyword, Role ，能有關聯+屬性的鏈接，我就會在 Yaml 增加載 Tags 標籤裡面作為未來可以查詢的 keyword。 若Everthing 查詢機率高的關鍵字，就會變成一個重要大類。<br>.<br>包含我讀了千百本書筆記，我經常查到關鍵字，能否累積起來做索引，依照 RAG， LangChain 裡念，我還不知道如何向量建檔或進入GraphDB 的裡念，你能建議我的讀書迭代知識習慣，如何把碎片化的內容，累積出來， 以下是細說我的讀書研究結合工作經驗，“我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄（例如什麼是LangChain, 然後是繼續理解後的筆記，我在檔名就會寫初識==我已經第一層次的認識它，但還有系列的知識我就用 keyword  去記錄並在檔名上呈現我的keyword,  然後就有上百個 .txt==是爬取還沒消化的，.md== 是消化成不同的主題 H1,H2,H3以問題的方式存在筆記，年代久了具有上千百個 .md .txt , .doc或pdf 是圖文配下來的，最終我就會在 everything 裡查關鍵字”，以下是筆記存放的邏輯： 1..txt：原始爬取 / 摘抄，未消化素材（raw）<br>2..md：消化后的结构化笔记，H1/H2/H3、问题导向（核心知识）<br>3..doc / PDF：图文、长报告、参考原文<br>4.文件名自带标记：初識==xxx、关键字标签，本身就是元数据<br>5.Everything：快速定位文件本体（永远保留，作为 “原始仓库入口”）</p><p>Q3:我已經會用 OpenCode+VScode 觀察學習 Github上的 Skill, 也改寫部分簡單的 Python+Vue框架的網頁，個人筆記APP應用，例如用 Hexo建立個人網站，將學習筆記撰寫在 .md 上，如果我 30年經驗，按照主題筆記，轉寫到多個 .md  檔，每個網頁有Tag，類似 Obsidian 的標籤筆記，DataClean 轉成有用的 .md 筆記，依據主題切塊，建立 Tag 關聯， HEXO 部署Git 版本管理，我這樣一系列是不是就可以當作理解 LangChain 的作品，現在已經有很多 Vibe Coding Agent 工具，以企業邊緣地端部署專業知識 RAG 為主的需求來說，用openCode開源項目做半組合的工具界面，是比重新開發一個連接，切換多種大模型的方法效率，我這樣的理解對嗎？</p><p>Q4: 我把閱讀文件的個人與組織需要的小組討論的知識（Team Leader，消化分類，有了共識後的分享，做分層次及分類的檔案存放，不要所有的東西都進資料庫，向量庫，保留雜碎的txt，做日後改寫，它的原則大約是這樣： </p><ol><li>不要把所有 <code>.txt</code> 爬虫原始内容全部强制进向量库：很多是噪声，选择性索引，优先以消化后的 md 为主。</li><li>PDF 如果是扫描图片，先 OCR；OCR 质量差的就只保留在 Everything，不进 RAG。</li><li>向量库和图数据库都只是索引层，<strong>权威正本永远是你本地文件</strong>，定期备份，索引可以重建。</li><li>习惯用文件名放关键字，这个习惯可以保留，同时把关键字放进 frontmatter，供向量和图谱取用，两边兼容。</li></ol><p>如果是這樣的使用習慣描述，我能把這樣的經驗具體描述成我對 RAG/LangChain 的理解嗎？目前這樣  1-100分我的理解及操作可以打幾分？ </p>]]>
+    </content>
+    <id>https://howkate.gitee.io/myblog/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/"/>
+    <published>2026-12-10T16:35:06.000Z</published>
+    <summary>
+      <![CDATA[<figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span]]>
+    </summary>
+    <title>my筆記帶上頭部元數據+命名原則</title>
+    <updated>2026-12-11T08:34:40.218Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <id>https://howkate.gitee.io/myblog/2026/12/11/1211-MD%E4%BB%A3%E7%A2%BC%E5%A1%8A%E7%A0%94%E8%AE%80-Tag/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/12/11/1211-MD%E4%BB%A3%E7%A2%BC%E5%A1%8A%E7%A0%94%E8%AE%80-Tag/"/>
+    <published>2026-12-10T16:26:49.000Z</published>
+    <title>1211-MD代碼塊研讀+Tag</title>
+    <updated>2026-12-10T16:26:49.821Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <id>https://howkate.gitee.io/myblog/2026/12/10/Ask/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/12/10/Ask/"/>
+    <published>2026-12-10T13:11:03.882Z</published>
+    <updated>2026-12-10T13:11:04.853Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <id>https://howkate.gitee.io/myblog/2026/11/30/%E5%A5%BD%E7%94%A8%E7%9A%84Skill%E4%BB%8B%E7%B4%B9-%E8%87%AA%E5%8B%95%E5%89%AA%E8%BC%AF%E8%A6%96%E9%A0%BB/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/11/30/%E5%A5%BD%E7%94%A8%E7%9A%84Skill%E4%BB%8B%E7%B4%B9-%E8%87%AA%E5%8B%95%E5%89%AA%E8%BC%AF%E8%A6%96%E9%A0%BB/"/>
+    <published>2026-11-30T15:33:35.000Z</published>
+    <title>好用的Skill介紹-自動剪輯視頻</title>
+    <updated>2026-11-30T15:33:35.958Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <category term="agile" scheme="https://howkate.gitee.io/myblog/tags/agile/"/>
+    <category term="PMP" scheme="https://howkate.gitee.io/myblog/tags/PMP/"/>
+    <category term="AI-Engineer" scheme="https://howkate.gitee.io/myblog/tags/AI-Engineer/"/>
+    <content>
+      <![CDATA[<h1 id="以下為使用的範例及應用場景-Q-數字表示-H1的大主題"><a href="#以下為使用的範例及應用場景-Q-數字表示-H1的大主題" class="headerlink" title="以下為使用的範例及應用場景, Q+數字表示 H1的大主題"></a>以下為使用的範例及應用場景, Q+數字表示 H1的大主題</h1><h1 id="問題：-LangChain-到底解決什麼問題"><a href="#問題：-LangChain-到底解決什麼問題" class="headerlink" title="問題： LangChain 到底解決什麼問題"></a>問題： LangChain 到底解決什麼問題</h1><h2 id="子問題1：-組件劃分"><a href="#子問題1：-組件劃分" class="headerlink" title="子問題1： 組件劃分"></a>子問題1： 組件劃分</h2><h1 id="Q11-日常每天隨手用Everything-的工具做筆記索引"><a href="#Q11-日常每天隨手用Everything-的工具做筆記索引" class="headerlink" title="Q11:日常每天隨手用Everything 的工具做筆記索引"></a>Q11:日常每天隨手用Everything 的工具做筆記索引</h1><p>Scenario: 我經常用 everything 工具查檔名路徑，包含我讀了千百本書筆記，我經常查到關鍵字，能否累積起來做索引，依照 RAG， LangChain 裡念，我還不知道如何向量建檔或進入GraphDB 的裡念，你能建議我的讀書迭代知識習慣，如何把碎片化的內容，累積出來， 以下是細說我的讀書研究結合工作經驗，“我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄（例如什麼是LangChain, 然後是繼續理解後的筆記，我在檔名就會寫初識==我已經第一層次的認識它，但還有系列的知識我就用 keyword 去記錄並在檔名上呈現我的keyword, 然後就有上百個 .txt==是爬取還沒消化的，.md== 是消化成不同的主題 H1,H2,H3以問題的方式存在筆記，年代久了具有上千百個 .md .txt , .doc或pdf 是圖文配下來的，最終我就會在 everything 裡查關鍵字”</p><p>於是我做了以下的 Rule 在我的筆記累積裡面，我想知道這能作為我 RAG/ LangChain 的工作經驗嗎？ </p><p>Scenario2： 我的知識體系裡面有依據專業角色R&amp;R 的分類，例如 Product PM/ Product Owner /BA/SA/ AI Engineer /Coding 這些角色有主導任務內容不同，也有同1個人主導，或發派給其他人協作， 我是否在 markdown yaml format 上再多加這個提示，幫助未來別人查某個工作任務的專業可能藏在哪種筆記裡，你建議如何做，增加 tags: 或 role==人的名稱+Task 名稱切割來表示？</p><p>Status： 對這個知識認知的層級 ，問題以提問為主，H1 表示大主題，其次做 H2/H3的 次要主題衍生，不要超過 3層，問題多了可以另外立主題或</p><p>重新開1個 .md 檔來描述問題</p><ul><li><code>tatus</code> 对应你自己的认知层级：初識、理解、实战、整合，刚好承接你现在文件名习惯</li><li><code>related</code> 是预填关联，后面可以自动喂给 GraphDB</li><li>正文继续保持「问题导向」H1/H2/H3，这对 RAG 非常友好，比大块散文效果好很多</li></ul><p>核心思路：<strong>不是把整个文件丢成一条向量，而是切块（chunk）</strong>。</p><ul><li>优先按你的 md 标题切：一个 H2 或 H3 作为一块，保留上下文标题，这样每一块都是一个独立小问题 / 观点</li><li>每一条 chunk 附带元数据：来源文件名、状态、关键词、创建时间</li><li>向量库存：向量 + 原文片段 + 元数据，不替代原始文件；检索命中后，直接跳转回 Everything 打开该文件</li></ul><h3 id="各字段用途说明"><a href="#各字段用途说明" class="headerlink" title="各字段用途说明"></a>各字段用途说明</h3><ol><li><strong><code>roles</code>：这份笔记涉及的专业角色（R&amp;R）</strong> 是角色清单，不是人。固定词汇表：<code>Product PM, Product Owner, BA, SA, AI Engineer, Coding(Developer), Test, Ops</code> 一份笔记可以多个角色，表示这件事会跨哪些角色负责 / 参考。适合过滤：「所有和 SA 有关的笔记」。</li><li><strong><code>lead</code>：主导人（单一负责人为主）</strong> 一个主负责人；如果是多人共同主导，可以改成 <code>leads: []</code> 数组。</li><li><strong><code>collaborators</code>：协作者名单</strong> 配合的其他人，区分「主导」和「参与协作」，刚好匹配你说的：同一个人兼任多角色，或者派发给别人协作。</li><li><strong><code>task</code>：具体任务名称（短名词）</strong> 例如：<code>需求拆解、NPI 评审、向量架构选型、原型验证</code>。</li><li><strong><code>task_category</code>：任务大类</strong> 用来归类任务，例如：需求分析、方案设计、开发实现、测试验证、项目风险、复盘。</li><li><strong><code>tags</code>：扁平化汇总标签（给简易检索兜底）</strong> 把角色、任务类别、核心关键词放进来。<ul><li>好处：简单工具、Everything 检索、轻量 RAG 过滤可以直接搜 tag；</li><li>注意：<code>tags</code> 是冗余汇总字段，**权威来源是上面 <code>roles / task / lead</code>**，后续脚本可以自动生成 tags，不用手动重复写。</li></ul></li></ol><ul><li><hr></li></ul><h3 id="阶段-2：向量索引（RAG）怎么做"><a href="#阶段-2：向量索引（RAG）怎么做" class="headerlink" title="阶段 2：向量索引（RAG）怎么做"></a>阶段 2：向量索引（RAG）怎么做</h3><p><mark>核心思路：<strong>不是把整个文件丢成一条向量，而是切块（chunk）</strong>。</mark></p><ul><li>优先按你的 md 标题切：一个 H2 或 H3 作为一块，保留上下文标题，这样每一块都是一个独立小问题 / 观点</li><li>每一条 chunk 附带元数据：来源文件名、状态、关键词、创建时间</li><li>向量库存：向量 + 原文片段 + 元数据，不替代原始文件；检索命中后，直接跳转回 Everything 打开该文件</li></ul><p>？？ 我可能需要一個程序，來跑我的工作流，做一個實際的產出 ： 適合我的工作流：</p><ol><li>写一个小脚本，遍历你的笔记目录，过滤 md、可提取文字的 PDF</li><li>按标题分割 chunk，调用 Embedding 模型 <mark>（還不懂，Ask 千問 給建議”）</mark></li><li>存入向量库（轻量起步：Chroma、Qdrant、LanceDB；不想维护服务优先用本地嵌入式）</li><li>做一个简单问答入口：输入问题 → 向量召回相关片段 → 交给 LLM 回答，同时返回原始文件路径，你一键在 Everything 打开核对原文</li></ol><p><mark>好处：以后你不问 “LangChain”，而是问 “怎么把零散笔记做成检索系统”，也能召回你相关的笔记，而不是只找字面一致。</mark></p><h3 id="阶段-3：知识图谱-GraphDB（进阶）"><a href="#阶段-3：知识图谱-GraphDB（进阶）" class="headerlink" title="阶段 3：知识图谱 GraphDB（进阶）"></a>阶段 3：知识图谱 GraphDB（进阶）</h3><p>等向量检索跑顺了再做。图数据库存的不是整篇文字，是<strong>实体和关系</strong>：</p><p>实体可以定义成：</p><ul><li>概念：LangChain、RAG、向量数据库</li><li>笔记：你的每一篇 md</li><li>书籍 / 网页来源</li><li>认知阶段：初識、实战、整合</li></ul><p>关系例如：</p><ul><li><code>笔记A</code> 讨论 <code>概念B</code></li><li><code>笔记A</code> 关联 <code>笔记C</code></li><li><code>概念B</code> 依赖 <code>概念D</code></li><li><code>笔记A</code> 状态是 <code>初識</code></li></ul><p>GraphDB 擅长回答这类 Everything + RAG 不容易回答的问题：</p><ul><li>“我所有标记初識的 AI 工具笔记有哪些，它们之间的依赖？”</li><li>“哪些知识点我只停留在初識，还没有实战整合？”</li><li>“哪些工作案例同时用到向量库和提示词工程？”</li></ul><p>起步推荐：先用 <code>Neo4j</code>，或者更轻量的 <code>Memgraph</code>；也可以先用 LLM 批量从你的 md frontmatter + 标题抽取实体关系，批量导入，不用手动一条一条建。</p><h3 id="阶段-4：保留你原本的迭代节奏"><a href="#阶段-4：保留你原本的迭代节奏" class="headerlink" title="阶段 4：保留你原本的迭代节奏"></a>阶段 4：保留你原本的迭代节奏</h3><p>你原本的学习流程升级版本：</p><ol><li>收集：网页摘抄、文字素材 → <code>.txt raw</code>，Everything 可搜，选择性索引进向量库</li><li>初識：整理成 md，标记 <code>status:初識</code>，标题以问题形式，写入关键词、related</li><li>理解 / 实战：后续重读、补充工作经验，更新同一篇 md，修改 status，追加关联</li><li>整合：跨多篇笔记提炼框架，产出新的整合笔记，在图里把多个旧知识点连起来</li><li>检索三条通路并行：<ul><li>想找原文文件：Everything</li><li>想问意思、综合回答：向量 RAG</li><li>想看脉络、缺口、知识网络：GraphDB</li></ul></li></ol><h2 id="四、落地路线建议（由简到难，避免卡住）"><a href="#四、落地路线建议（由简到难，避免卡住）" class="headerlink" title="四、落地路线建议（由简到难，避免卡住）"></a>四、落地路线建议（由简到难，避免卡住）</h2><h3 id="第-1-档（一周内可以上手，成本最低）"><a href="#第-1-档（一周内可以上手，成本最低）" class="headerlink" title="第 1 档（一周内可以上手，成本最低）"></a>第 1 档（一周内可以上手，成本最低）</h3><p>不用搭复杂服务，我已經用 HeXO做 title  YMAL format 就類似這個 .md 檔的呈現“ </p><ul><li>给新写的 md 统一加上 frontmatter；旧笔记分批补，不用一次性全部改完</li><li>用现成工具做本地 RAG：如 LlamaIndex、LangChain + Chroma，写一个简单遍历脚本，批量向量化你的笔记文件夹</li><li>检索返回结果附带文件路径，点一下就可以在 Everything 打开原件</li></ul><h3 id="第-2-档（稳定之后）–》-還不知如何做？"><a href="#第-2-档（稳定之后）–》-還不知如何做？" class="headerlink" title="### 第 2 档（稳定之后）–》 還不知如何做？"></a>### 第 2 档（稳定之后）–》 還不知如何做？</h3><p>搭建固定 pipeline：新增 / 修改笔记时自动检测变化、增量更新向量库，不用每次全量重建。</p><h3 id="第-3-档（长期）-开启实体抽取，导入-Neo4j，做知识图谱查询，用来做学习复盘，看清自己哪些地方碎片化、缺少串联。"><a href="#第-3-档（长期）-开启实体抽取，导入-Neo4j，做知识图谱查询，用来做学习复盘，看清自己哪些地方碎片化、缺少串联。" class="headerlink" title="第 3 档（长期）### 开启实体抽取，导入 Neo4j，做知识图谱查询，用来做学习复盘，看清自己哪些地方碎片化、缺少串联。"></a><mark>第 3 档（长期）### 开启实体抽取，导入 Neo4j，做知识图谱查询，用来做学习复盘，看清自己哪些地方碎片化、缺少串联。</mark></h3><ol><li>不要把所有 <code>.txt</code> 爬虫原始内容全部强制进向量库：很多是噪声，选择性索引，优先以你消化后的 md 为主。</li><li>PDF 如果是扫描图片，先 OCR；OCR 质量差的就只保留在 Everything，不进 RAG。</li><li>向量库和图数据库都只是索引层，<strong>权威正本永远是你本地文件</strong>，定期备份，索引可以重建。</li><li>你习惯用文件名放关键字，这个习惯可以保留，同时把关键字放进 frontmatter，供向量和图谱取用，两边兼容。</li></ol><p>如果你想要，我下一步可以给你两个东西任选其一：</p><ul><li>一个可直接运行的 Python 小脚本：扫描你的 md 目录、按标题切 chunk、送入本地向量库（LlamaIndex / LangChain 版本）；或者</li><li>一份 Neo4j 实体关系抽取的提示词 + 导入样例，用来把你的笔记生成知识图谱。</li></ul><h2 id="两种查询方式怎么配合"><a href="#两种查询方式怎么配合" class="headerlink" title="两种查询方式怎么配合"></a>两种查询方式怎么配合</h2><h3 id="①-字面快速搜（Everything）"><a href="#①-字面快速搜（Everything）" class="headerlink" title="① 字面快速搜（Everything）"></a>① 字面快速搜（Everything）</h3><p>你原本文件名习惯保留，文件名可以简写标记，例如： <code>初識==RAG方案评估-PM-BA.md</code> 文件名放精简标记，方便你随手在 Everything 快速定位；详细权责关系交给 YAML，不把文件名搞得爆炸长。</p><h3 id="②-RAG-向量库过滤"><a href="#②-RAG-向量库过滤" class="headerlink" title="② RAG / 向量库过滤"></a>② RAG / 向量库过滤</h3><p>向量检索时，用元数据过滤：</p><blockquote><p>只召回 <code>roles</code> 包含 <code>Product PM</code>、<code>task_category</code> 是「方案设计」的笔记，再做语义问答。</p></blockquote><h3 id="③-GraphDB-知识图谱（长期）-這個目前我還不會，我先記錄著，依據我的能力到第上階段再做！"><a href="#③-GraphDB-知识图谱（长期）-這個目前我還不會，我先記錄著，依據我的能力到第上階段再做！" class="headerlink" title="③ GraphDB 知识图谱（长期）, 這個目前我還不會，我先記錄著，依據我的能力到第上階段再做！"></a>③ GraphDB 知识图谱（长期）, 這個目前我還不會，我先記錄著，依據我的能力到第上階段再做！</h3><p>这些字段可以直接抽成实体与关系：</p><ul><li>实体：人（王小明）、角色（Product PM）、任务（RAG 方案评估）、笔记（本篇 md）</li><li>关系：<ul><li><code>王小明</code> 担任 <code>Product PM</code></li><li><code>王小明</code> 主导 <code>RAG 方案评估</code></li><li><code>李工</code> 协作 <code>RAG 方案评估</code></li><li><code>RAG 方案评估</code> 涉及角色 <code>BA</code>、<code>AI Engineer</code></li><li><code>笔记X</code> 讨论 <code>任务Y</code></li></ul></li></ul><p>这样以后就能回答复杂问题：</p><ul><li>哪些任务是王小明以 PM 身份主导，同时有 SA 参与？</li><li>哪些任务属于需求分析，同时需要 AI Engineer 介入？</li></ul>]]>
+    </content>
+    <id>https://howkate.gitee.io/myblog/2026/11/30/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A+%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/11/30/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A+%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/"/>
+    <published>2026-11-30T15:25:04.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="以下為使用的範例及應用場景-Q-數字表示-H1的大主題"><a href="#以下為使用的範例及應用場景-Q-數字表示-H1的大主題" class="headerlink" title="以下為使用的範例及應用場景, Q+數字表示 H1的大主題"></a>以下為使]]>
+    </summary>
+    <title>筆記帶上頭部元數據(YAML Format) +命名原則</title>
+    <updated>2026-12-11T08:34:11.046Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <id>https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/"/>
+    <published>2026-11-30T15:25:04.000Z</published>
+    <title>我用HEXO寫部落格</title>
+    <updated>2026-11-30T15:25:04.502Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <category term="Hex" scheme="https://howkate.gitee.io/myblog/tags/Hex/"/>
+    <category term="教學" scheme="https://howkate.gitee.io/myblog/tags/%E6%95%99%E5%AD%B8/"/>
+    <category term="網站架設" scheme="https://howkate.gitee.io/myblog/tags/%E7%B6%B2%E7%AB%99%E6%9E%B6%E8%A8%AD/"/>
+    <category term="Blog" scheme="https://howkate.gitee.io/myblog/tags/Blog/"/>
+    <content>
+      <![CDATA[<h2 id="什麼是-HEXO"><a href="#什麼是-HEXO" class="headerlink" title="什麼是 HEXO"></a>什麼是 HEXO</h2><p><img loading="lazy" decoding="async" src="file:///C:/Users/PC/Pictures/Typedown/2889984d-e4e8-40fa-92e3-0da7b2df67a2.png" alt="2889984d-e4e8-40fa-92e3-0da7b2df67a2"></p><p>我如何用它  : 指令用法  npx hexo new “我用HEXO寫部落格“  ，要寫標題=title</p><h3 id="Hexo-簡單一句話"><a href="#Hexo-簡單一句話" class="headerlink" title="Hexo 簡單一句話"></a>Hexo 簡單一句話</h3><p><strong>Hexo 是基於 Node.js 的「靜態部落格框架」</strong>：你用 Markdown（<code>.md</code>）寫文章，下指令，</p><p>它幫你把一堆 md 自動轉成一整組純 HTML 靜態網站，可免費部署到 GitHub Pages 等平台，</p><p>做成屬於你自己的獨立部落格Hexo。</p><h2 id="重點觀念（靜態網站是什麼）"><a href="#重點觀念（靜態網站是什麼）" class="headerlink" title="重點觀念（靜態網站是什麼）"></a>重點觀念（靜態網站是什麼）</h2><p>一般 WordPress 是「動態部落格」：後台有資料庫、伺服器要跑程式；<br>Hexo 是<strong>預先在你本機電腦把全部網頁產生好</strong>（輸出到 <code>public/</code>），上線之後伺服器只需要單純提供 HTML、CSS、圖片，<strong>不用資料庫、速度快、不容易掛掉</strong>Halo。</p><h2 id="你的資料夾-D-HEXO-myblog-myblog-就是一整個-Hexo-專案"><a href="#你的資料夾-D-HEXO-myblog-myblog-就是一整個-Hexo-專案" class="headerlink" title="你的資料夾 D:\HEXO\myblog\myblog 就是一整個 Hexo 專案"></a>你的資料夾 <code>D:\HEXO\myblog\myblog</code> 就是一整個 Hexo 專案</h2><p>流程對應你手上的檔案：</p><ol><li>寫文章：<code>source/_posts/</code> 放你的 <code>.md</code>（就是你剛在問的 Markdown）</li><li>預覽：<code>hexo s</code>，瀏覽器打開 <code>http://localhost:4000</code> 看效果</li><li>產生網頁：<code>hexo g</code> → 輸出到 <code>public/</code></li><li>上線發布：<code>hexo d</code>，一鍵丟到網路上給別人看</li></ol><h2 id="特色"><a href="#特色" class="headerlink" title="特色"></a>特色</h2><p>✅ 原生支援 Markdown（正好就是你現在在研究的）<br>✅ 超多免費主題、插件（評論、搜尋、分類、標籤）<br>✅ 文章就是純 md 檔，<strong>備份、搬移都很方便</strong>，不會被平台綁住<br>✅ 可以放圖片，有內建的文章資源資料夾機制（前面講的 <code>post_asset_folder</code>）</p><h2 id="注意小標題，及-貼圖方法"><a href="#注意小標題，及-貼圖方法" class="headerlink" title="注意小標題，及 貼圖方法"></a>注意小標題，及 貼圖方法</h2><h2 id="這是小標題"><a href="#這是小標題" class="headerlink" title="這是小標題"></a>這是小標題</h2><p>這裡寫內文，支援 <strong>粗體</strong>、<em>斜體</em>、<code>程式碼</code>。</p><ul><li>項目清單 1</li><li>項目清單 2</li></ul><ol><li>編號清單</li><li>第二項  ![貼圖說明][圖片網址]   [URL的文字] [<a href="https://demo.com/">https://demo.com</a> ] 做1個視頻教學= AI自動剪輯視頻</li></ol><p><img loading="lazy" decoding="async" src="%E5%9C%96%E7%89%87%E7%B6%B2%E5%9D%80" alt="圖片說明"></p><p><a href="https://example.com/">連結文字</a><br>第 5 步：預覽成果</p><ul><li>雙擊 D:\HEXO\啟動部落格.bat（會開瀏覽器到 <a href="http://localhost:4000/">http://localhost:4000</a> ），或</li><li>手動跑 npx hexo server。<br>改 .md 存檔後，瀏覽器重新整理就會看到新文章。</li></ul><h2 id="圖片測試"><a href="#圖片測試" class="headerlink" title="圖片測試"></a>圖片測試</h2><p>[訴求】：剪輯1條短視頻，要 【去停頓，裁成豎直屏，加字幕，調音量 】 1樣1樣點選到手酸，用 AI 幫我剪，找1個 在Github 上好用的skill. 它給 AII編程助手，裝上1套 Local 的剪輯工具， 有 42個工具。剪切，拼接，去靜音，貼字幕，調色，響度提醒， 用 本地的 ffmpeg , 不上傳素材，不需要 API Key</p><p> </p><p>【用法及好處】： </p><p>#1. 門正對1個mp4 檔案，每次剪輯前，他會先讀出視頻時長（秒數-長度，）分辨率，幀率 fps, 聲道</p>]]>
+    </content>
+    <id>https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/</id>
+    <link href="https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/"/>
+    <published>2026-11-30T15:23:10.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="什麼是-HEXO"><a href="#什麼是-HEXO" class="headerlink" title="什麼是 HEXO"></a>什麼是 HEXO</h2><p><img loading="lazy" decoding="async" src="file]]>
+    </summary>
+    <title>my我的第一篇 HeXO 寫的文章</title>
+    <updated>2026-12-11T08:47:30.254Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <content>
+      <![CDATA[<h1 id="这是第一个网页"><a href="#这是第一个网页" class="headerlink" title="这是第一个网页"></a>这是第一个网页</h1><h2 id="为什么要写一个网页"><a href="#为什么要写一个网页" class="headerlink" title="为什么要写一个网页"></a>为什么要写一个网页</h2><h2 id="为什么要建立个人网页"><a href="#为什么要建立个人网页" class="headerlink" title="为什么要建立个人网页"></a>为什么要建立个人网页</h2>]]>
+    </content>
+    <id>https://howkate.gitee.io/myblog/2021/07/08/my1blog/</id>
+    <link href="https://howkate.gitee.io/myblog/2021/07/08/my1blog/"/>
+    <published>2021-07-08T14:37:11.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="这是第一个网页"><a href="#这是第一个网页" class="headerlink" title="这是第一个网页"></a>这是第一个网页</h1><h2 id="为什么要写一个网页"><a href="#为什么要写一个网页" class="header]]>
+    </summary>
+    <title>我的第一个页面</title>
+    <updated>2021-07-08T14:48:55.234Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <content>
+      <![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p><h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p><h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p><h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p><h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>]]>
+    </content>
+    <id>https://howkate.gitee.io/myblog/2021/07/08/hello-world/</id>
+    <link href="https://howkate.gitee.io/myblog/2021/07/08/hello-world/"/>
+    <published>2021-07-08T10:18:17.628Z</published>
+    <summary>
+      <![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for]]>
+    </summary>
+    <title>Hello World</title>
+    <updated>1985-10-26T08:15:00.000Z</updated>
+  </entry>
+</feed>
