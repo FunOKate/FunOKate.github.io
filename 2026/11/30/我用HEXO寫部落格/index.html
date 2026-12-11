@@ -1,237 +1,184 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>我用HEXO寫部落格 | AutoKate 生活智慧</title>
-<meta name="description" content="">
-
-<meta name="author" content="Kate Kuo">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f9fd">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1628">
-<meta name="color-scheme" content="light dark">
-<link rel="canonical" href="https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/">
-<meta property="og:type" content="article">
+  <meta charset="utf-8">
+  
+  <title>我用HEXO寫部落格 | AutoKate 生活智慧</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta property="og:type" content="article">
 <meta property="og:title" content="我用HEXO寫部落格">
-<meta property="og:url" content="https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/index.html">
+<meta property="og:url" content="https://funokate.github.io/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/index.html">
 <meta property="og:site_name" content="AutoKate 生活智慧">
 <meta property="og:locale" content="zh_TW">
 <meta property="article:published_time" content="2026-11-30T15:25:04.000Z">
 <meta property="article:modified_time" content="2026-11-30T15:25:04.502Z">
 <meta property="article:author" content="Kate Kuo">
-<meta name="twitter:card" content="summary_large_image">
-<script>
-  (function () {
-    try {
-      var t = localStorage.getItem('bs-theme');
-      if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
-    } catch (e) {}
-    document.documentElement.classList.add('js');
-    addEventListener('pagereveal', function (e) {
-      if (e.viewTransition) { e.viewTransition.ready.catch(function () {}); e.viewTransition.finished.catch(function () {}); }
-    });
-  })();
-</script>
-<link rel="preload" href="/myblog/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="AutoKate 生活智慧" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.ico">
+  
+  
+<link rel="stylesheet" href="/css/typing.css">
 
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400..900&family=Noto+Sans+SC:wght@900&display=swap">
+  
+<link rel="stylesheet" href="/css/donate.css">
 
-<link rel="stylesheet" href="/myblog/css/bisect.css">
-<link rel="alternate" type="application/atom+xml" title="AutoKate 生活智慧" href="/myblog/atom.xml">
-<script type="speculationrules">
-{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}}]},"eagerness":"moderate"}]}
-</script>
-
+  
+  
 <meta name="generator" content="Hexo 7.3.0"></head>
-<body class="is-post">
-<a class="bs-skip" href="#main">跳到正文</a>
-<svg class="bs-defs" width="0" height="0" aria-hidden="true" focusable="false">
-  <!-- 列表里的图片统一压成深空—分界蓝—冰白三色调 -->
-  <filter id="bs-duotone" color-interpolation-filters="sRGB">
-    <feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0  .2126 .7152 .0722 0 0  .2126 .7152 .0722 0 0  0 0 0 1 0"/>
-    <feComponentTransfer>
-      <feFuncR type="table" tableValues=".059 .090 .957"/>
-      <feFuncG type="table" tableValues=".090 .278 .976"/>
-      <feFuncB type="table" tableValues=".165 .902 .992"/>
-    </feComponentTransfer>
-  </filter>
-</svg>
 
-
-<header class="bs-header" data-header>
-  <a class="bs-brand" href="/myblog/" aria-label="AutoKate 生活智慧 首頁">
-    <span class="bs-mark" aria-hidden="true"></span>
-    <span class="bs-brand__name">AutoKate 生活智慧</span>
-  </a>
-  <nav class="bs-nav" id="bs-nav" aria-label="主導覽">
-    <ul>
-      
-      <li>
-        <a href="/myblog/" aria-current="page">
-          <span class="bs-nav__no">01</span>
-          <span class="bs-nav__zh">文章</span>
-          <span class="bs-nav__en">Posts</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/myblog/archives/">
-          <span class="bs-nav__no">02</span>
-          <span class="bs-nav__zh">歸檔</span>
-          <span class="bs-nav__en">Archive</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/myblog/categories/">
-          <span class="bs-nav__no">03</span>
-          <span class="bs-nav__zh">分類</span>
-          <span class="bs-nav__en">Categories</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/myblog/tags/">
-          <span class="bs-nav__no">04</span>
-          <span class="bs-nav__zh">標籤</span>
-          <span class="bs-nav__en">Tags</span>
-        </a>
-      </li>
-      
-      <li>
-        <a href="/myblog/about/">
-          <span class="bs-nav__no">05</span>
-          <span class="bs-nav__zh">關於</span>
-          <span class="bs-nav__en">About</span>
-        </a>
-      </li>
-      
+  
+    
+      <body>
+    
+  
+      <div id="container" class="container">
+        <article id="post-我用HEXO寫部落格" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <header id="header" class="header">
+  <nav class="mobile-nav">
+    <h1 class="nickname">AutoKate 生活智慧</h1>
+    <ul class="mobile-nav-menu">
+      <label for="mobile-menu-toggle"><a id="menu-button">&#9776; Menu</a></label>
+      <input type="checkbox" id="mobile-menu-toggle"/>
+      <ul class="mobile-nav-link">
+        
+        <a href="/">Home</a>
+        
+        <a href="/archives">Archives</a>
+        
+        <a href="/about">About</a>
+        
+      </ul>
     </ul>
   </nav>
-  <div class="bs-tools">
-    <button class="bs-tool bs-tool--search" type="button" data-search-open aria-label="搜尋">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-      <kbd>⌘K</kbd>
-    </button>
-    <button class="bs-tool bs-tool--theme" type="button" data-theme-toggle aria-label="切換深淺色">
-      <span class="bs-halfdot" aria-hidden="true"></span>
-    </button>
-    <button class="bs-tool bs-tool--menu" type="button" data-menu-toggle aria-expanded="false" aria-controls="bs-nav">
-      <span class="bs-burger" aria-hidden="true"></span><span class="bs-sr">選單</span>
-    </button>
-  </div>
+	
+		<nav id="main-nav" class="main-nav">
+	
+	
+	  <a class="main-nav-link" href="/">Home</a>
+	
+	  <a class="main-nav-link" href="/archives">Archives</a>
+	
+	  <a class="main-nav-link" href="/about">About</a>
+	
+  </nav>
 </header>
 
-<main id="main" tabindex="-1">
-<article class="bs-post" data-font="sans">
-  <header class="bs-phead">
-    <div class="bs-phead__text">
-      <p class="bs-kicker">NO.05</p>
-      <h1 class="bs-phead__title">我用HEXO寫部落格</h1>
-      
-      <dl class="bs-phead__meta">
-        <div><dt>發布 DATE</dt><dd><time datetime="2026-11-30T15:25:04.000Z">2026.11.30</time></dd></div>
-        <div><dt>字數 WORDS</dt><dd>0</dd></div>
-        <div><dt>閱讀 READ</dt><dd>1 分鐘</dd></div>
-      </dl>
-    </div>
-    <figure class="bs-phead__cover" aria-hidden="true">
-      <svg class="bs-gen" viewBox="0 0 1200 800" preserveAspectRatio="xMinYMid slice" role="img" aria-label="我用HEXO寫部落格">
-<defs><clipPath id="gq0tzqm"><rect x="0" y="375.7" width="1200" height="424.3"/></clipPath></defs>
-<rect class="bs-gen__w" width="1200" height="800"/>
-<text class="bs-gen__glyph bs-gen__b" x="127.1" y="688">我</text>
-<g clip-path="url(#gq0tzqm)"><rect class="bs-gen__b" width="1200" height="800"/><path d="M0 15H1200M0 30H1200M0 45H1200M0 60H1200M0 75H1200M0 90H1200M0 105H1200M0 120H1200M0 135H1200M0 150H1200M0 165H1200M0 180H1200M0 195H1200M0 210H1200M0 225H1200M0 240H1200M0 255H1200M0 270H1200M0 285H1200M0 300H1200M0 315H1200M0 330H1200M0 345H1200M0 360H1200M0 375H1200M0 390H1200M0 405H1200M0 420H1200M0 435H1200M0 450H1200M0 465H1200M0 480H1200M0 495H1200M0 510H1200M0 525H1200M0 540H1200M0 555H1200M0 570H1200M0 585H1200M0 600H1200M0 615H1200M0 630H1200M0 645H1200M0 660H1200M0 675H1200M0 690H1200M0 705H1200M0 720H1200M0 735H1200M0 750H1200M0 765H1200M0 780H1200M0 795H1200" class="bs-gen__e" stroke-width="1.5" fill="none" opacity=".35"/><text class="bs-gen__glyph bs-gen__w" x="127.1" y="688">我</text></g>
-<text class="bs-gen__label" x="40" y="64">NO.05 / 2026</text>
-</svg>
-    </figure>
-  </header>
+  <hr/>
+  <div class="article-inner">
+    
 
-  <div class="bs-post__layout">
-    <aside class="bs-rail" aria-label="閱讀進度與目錄">
-      <div class="bs-rail__inner">
-        <a class="bs-progress" href="#top" data-to-top aria-label="回到頂部"><span class="bs-progress__fill"></span></a>
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      我用HEXO寫部落格
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry typo" itemprop="articleBody">
+      
+        
+      
+      
+    </div>
+    <footer class="article-footer">
+      <ul class="article-meta">
+        <li>
+          <span class="label">Published Date:</span>
+          <a href="/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/" class="article-date">
+  <time class="dt-published" datetime="2026-11-30T15:25:04.000Z" itemprop="datePublished">2026-11-30</time>
+</a>
+
+        </li>
+        
+        
+        <hr/>
+      </ul>
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav" class="article-nav">
+  
+    <a href="/2026/11/30/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A+%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/" id="article-nav-newer" class="article-nav-link-wrap newer">
+      <strong class="article-nav-caption">Newer</strong>
+      <div class="article-nav-title">
+        
+          筆記帶上頭部元數據(YAML Format) +命名原則
         
       </div>
-    </aside>
-    <div class="bs-prose" data-prose>
-      
-    </div>
-  </div>
-
-  <footer class="bs-pfoot">
-    
-    <div class="bs-pfoot__grid">
-      
-      <p class="bs-license">
-        <span class="bs-kicker">LICENSE</span>
-        本文作者 Kate Kuo，採用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 授權。
-        轉載請註明出處：<a href="https://howkate.gitee.io/myblog/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/">https:&#x2F;&#x2F;howkate.gitee.io&#x2F;myblog&#x2F;2026&#x2F;11&#x2F;30&#x2F;%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC&#x2F;</a>
-      </p>
-      
-      
-      
-    </div>
-  </footer>
-
-  <nav class="bs-pnav" aria-label="分頁">
-    
-    <a class="bs-pnav__item bs-pnav__item--newer" href="/myblog/2026/11/30/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A+%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/" rel="prev">
-      <span class="bs-kicker">← 較新 NEWER</span><span class="bs-pnav__t">筆記帶上頭部元數據(YAML Format) +命名原則</span>
     </a>
-    
-    
-    <a class="bs-pnav__item bs-pnav__item--older" href="/myblog/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/" rel="next">
-      <span class="bs-kicker">較早 OLDER →</span><span class="bs-pnav__t">my我的第一篇 HeXO 寫的文章</span>
+  
+  
+    <a href="/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/" id="article-nav-older" class="article-nav-link-wrap older">
+      <strong class="article-nav-caption">Older</strong>
+      <div class="article-nav-title">my我的第一篇 HeXO 寫的文章</div>
     </a>
-    
-  </nav>
+  
+</nav>
+
 
   
 </article>
-</main>
 
-<footer class="bs-footer">
-  <div class="bs-footer__white">
-    <a class="bs-brand bs-brand--footer" href="/myblog/">
-      <span class="bs-mark" aria-hidden="true"></span>
-      <span class="bs-brand__name">AutoKate 生活智慧</span>
-    </a>
-    
-    <ul class="bs-footer__social">
-      
-      <li><a href="/myblog/atom.xml">RSS</a></li>
-    </ul>
-    <p class="bs-footer__meta">
-      © 2021—2026 Kate Kuo
-       · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>
-      · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 與 <a href="https://github.com/LiuXiu233/hexo-theme-bisect" target="_blank" rel="noopener">Bisect</a> 主題驅動
-    </p>
-  </div>
-  <div class="bs-footer__blue">
-    
 
-    
-    <div class="bs-footer__actions">
+
+
+
+
+
+
+
+
+      </div>
       
-      <a class="bs-btn bs-btn--line" href="#top" data-to-top>回到頂部 ↑</a>
+    <footer id="footer" class="post-footer footer">
+      
+      <hr/>
+      <div id="footerContent" class="footer-content">
+        <p>感謝閱讀</p>
+
+
+      </div>
+    </footer>
+
+      
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3/dist/jquery.min.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js"></script>
+
+
+
+
+
+<script src="/js/typing.js"></script>
+
+<!--[if lt IE 9]>
+<script src="https://cdn.jsdelivr.net/npm/html5shiv@3/dist/html5shiv.min.js"></script>
+<![endif]-->
+
+
+
+
+
+
+
     </div>
-  </div>
-</footer>
-<script id="bs-config" type="application/json">{"root":"/myblog/","search":"/myblog/search.xml","lang":"zh-TW","comments":null,"chatra":{"enable":false,"id":null},"mermaid":{"enable":true,"js":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.min.js"},"i18n":{"copy":"複製","copied":"已複製","failed":"複製失敗","empty":"沒有找到。換個詞試試，或輸入 > 查看指令。","unavailable":"沒有找到搜尋索引。安裝 hexo-generator-searchdb 後即可搜尋。","kindTitle":"標題","kindTag":"標籤","kindText":"正文","cmdTheme":"切換深淺色","cmdRandom":"隨機讀一篇","cmdTop":"回到頁面頂部","cmdArchive":"開啟歸檔"}}</script>
-
-<dialog class="bs-search" id="bs-search" aria-label="搜尋文章或輸入指令">
-  <form class="bs-search__bar" method="dialog" role="search">
-    <span class="bs-search__prompt" aria-hidden="true">&gt;</span>
-    <label class="bs-sr" for="bs-search-input">搜尋文章或輸入指令</label>
-    <input id="bs-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="搜尋標題、正文、標籤……  輸入 &gt; 查看指令">
-    <button class="bs-search__close" type="submit" aria-label="關閉">esc</button>
-  </form>
-  <ol class="bs-search__list" id="bs-search-list" role="listbox" aria-label="結果"></ol>
-  <p class="bs-search__hint"><span>↑↓ 選擇</span><span>↵ 開啟</span><span>&gt;theme · &gt;random · &gt;top · &gt;archive</span></p>
-</dialog>
-
-<script type="module" src="/myblog/js/bisect.js"></script>
-</body>
+  </body>
 </html>
