@@ -18,6 +18,9 @@
   
     <link rel="shortcut icon" href="/favicon.ico">
   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
   
 <link rel="stylesheet" href="/css/typing.css">
 
@@ -34,16 +37,158 @@
     
   
       <div id="container" class="container">
-        <div class="home">
+        <header id="header" class="header">
+  <nav class="mobile-nav">
+    <h1 class="nickname">AutoKate 生活智慧</h1>
+    <ul class="mobile-nav-menu">
+      <label for="mobile-menu-toggle"><a id="menu-button">&#9776; Menu</a></label>
+      <input type="checkbox" id="mobile-menu-toggle"/>
+      <ul class="mobile-nav-link">
+        
+        <a href="/">首頁</a>
+        
+        <a href="/project">Project</a>
+        
+        <a href="/archives">Writing</a>
+        
+        <a href="/tags">標籤</a>
+        
+        <a href="/categories">分類</a>
+        
+        <a href="/follow">跟進</a>
+        
+        <a href="/about">About</a>
+        
+      </ul>
+    </ul>
+  </nav>
+	
+		<nav id="main-nav" class="main-nav">
+	
+	
+	  <a class="main-nav-link" href="/">首頁</a>
+	
+	  <a class="main-nav-link" href="/project">Project</a>
+	
+	  <a class="main-nav-link" href="/archives">Writing</a>
+	
+	  <a class="main-nav-link" href="/tags">標籤</a>
+	
+	  <a class="main-nav-link" href="/categories">分類</a>
+	
+	  <a class="main-nav-link" href="/follow">跟進</a>
+	
+	  <a class="main-nav-link" href="/about">About</a>
+	
+  </nav>
+</header>
+
+<div class="home">
   <div class="content">
     <div class="profile">
+      <img class="home-banner" src="/images/banner.png" alt="AutoKate 生活智慧">
       <h1 class="nickname">AutoKate 生活智慧</h1>
-      <div class="description">
-        <p><p>這裡記錄我的學習筆記、讀書心得與工作經驗。</p>
-</p>
-      </div>
+      <div class="description"><p>這裡記錄我的學習筆記、讀書心得與工作經驗。</p>
+</div>
     </div>
     <hr/>
+
+    
+    <section class="home-section">
+      <h2 class="section-title">Project</h2>
+      <div class="project-grid">
+        
+          <article class="project-card" data-name="我的部落格" data-desc="用 Hexo 建立的個人部落格，紀錄學習筆記、讀書心得與工作經驗。" data-url="https://github.com/FunOKate/FunOKate.github.io" data-date="2026-01-01">
+            <div class="project-icons">
+              <button class="icon-btn icon-follow" type="button" data-action="follow" title="精選跟進" aria-label="精選跟進">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </button>
+              <button class="icon-btn icon-tag" type="button" data-action="tag" title="加入標籤" aria-label="加入標籤">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+              </button>
+              <a class="icon-btn icon-link" href="https://github.com/FunOKate/FunOKate.github.io" target="_blank" rel="noopener" title="開啟專案" aria-label="開啟專案">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="project-name"><a href="https://github.com/FunOKate/FunOKate.github.io" target="_blank" rel="noopener">我的部落格</a></h3>
+            <span class="project-date">2026-01-01</span>
+            <p class="project-desc">用 Hexo 建立的個人部落格，紀錄學習筆記、讀書心得與工作經驗。</p>
+            <div class="project-tags"></div>
+          </article>
+        
+          <article class="project-card" data-name="專案二" data-desc="這裡放專案的簡短描述，一行或兩行都可以。" data-url="https://github.com/FunOKate" data-date="2026-06-15">
+            <div class="project-icons">
+              <button class="icon-btn icon-follow" type="button" data-action="follow" title="精選跟進" aria-label="精選跟進">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </button>
+              <button class="icon-btn icon-tag" type="button" data-action="tag" title="加入標籤" aria-label="加入標籤">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+              </button>
+              <a class="icon-btn icon-link" href="https://github.com/FunOKate" target="_blank" rel="noopener" title="開啟專案" aria-label="開啟專案">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <h3 class="project-name"><a href="https://github.com/FunOKate" target="_blank" rel="noopener">專案二</a></h3>
+            <span class="project-date">2026-06-15</span>
+            <p class="project-desc">這裡放專案的簡短描述，一行或兩行都可以。</p>
+            <div class="project-tags"></div>
+          </article>
+        
+      </div>
+    </section>
+    
+
+    <section class="home-section">
+      <h2 class="section-title">Writing</h2>
+      <ul class="post-list">
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/">my筆記帶上頭部元數據+命名原則</a>
+            <span class="post-date">2026-12-11</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/12/11/1211-MD%E4%BB%A3%E7%A2%BC%E5%A1%8A%E7%A0%94%E8%AE%80-Tag/">1211-MD代碼塊研讀+Tag</a>
+            <span class="post-date">2026-12-11</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/12/10/Ask/"></a>
+            <span class="post-date">2026-12-10</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/11/30/%E5%A5%BD%E7%94%A8%E7%9A%84Skill%E4%BB%8B%E7%B4%B9-%E8%87%AA%E5%8B%95%E5%89%AA%E8%BC%AF%E8%A6%96%E9%A0%BB/">好用的Skill介紹-自動剪輯視頻</a>
+            <span class="post-date">2026-11-30</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/11/30/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A+%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/">筆記帶上頭部元數據(YAML Format) +命名原則</a>
+            <span class="post-date">2026-11-30</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/">我用HEXO寫部落格</a>
+            <span class="post-date">2026-11-30</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/">my我的第一篇 HeXO 寫的文章</a>
+            <span class="post-date">2026-11-30</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2021/07/08/my1blog/">我的第一个页面</a>
+            <span class="post-date">2021-07-08</span>
+          </li>
+        
+          <li class="post-row">
+            <a class="post-title" href="/2021/07/08/hello-world/">Hello World</a>
+            <span class="post-date">2021-07-08</span>
+          </li>
+        
+      </ul>
+    </section>
   </div>
 </div>
     <ul class="footer-links">
@@ -90,6 +235,9 @@
 
 
 <script src="/js/typing.js"></script>
+
+
+<script src="/js/projects.js"></script>
 
 <!--[if lt IE 9]>
 <script src="https://cdn.jsdelivr.net/npm/html5shiv@3/dist/html5shiv.min.js"></script>
