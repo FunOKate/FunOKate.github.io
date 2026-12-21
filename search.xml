@@ -1,9 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>我用HEXO寫部落格</title>
+    <url>/2026/11/30/1001-%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/</url>
+    <content><![CDATA[<h3 id="直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行"><a href="#直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行" class="headerlink" title="直接測試從 D:\HEXO\myblog\source_posts 改寫 .md 是否可行"></a>直接測試從 D:\HEXO\myblog\source_posts 改寫 .md 是否可行</h3>]]></content>
+      <categories>
+        <category>學習筆記</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
+      <tags>
+        <tag>教學</tag>
+        <tag>網站架設</tag>
+        <tag>Blog</tag>
+      </tags>
+  </entry>
+  <entry>
     <title></title>
     <url>/2026/12/10/Ask/</url>
     <content><![CDATA[]]></content>
+  </entry>
+  <entry>
+    <title>這是一個寫步驟流程圖的模板，可以放代碼塊+內文字</title>
+    <url>/2026/11/30/12-Step%20%E6%AD%A5%E9%A9%9F%E6%A8%A1%E6%9D%BF/</url>
+    <content><![CDATA[<h3 id="這是一個-步驟標題"><a href="#這是一個-步驟標題" class="headerlink" title="這是一個 步驟標題"></a>這是一個 步驟標題</h3><table>
+<thead>
+<tr>
+<th align="center">步驟</th>
+<th>重點子標題</th>
+<th>說明短文</th>
+<th>代碼塊</th>
+<th>⚠️ 注意事項 / 常見錯誤</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><strong>1</strong></td>
+<td>安裝</td>
+<td>說明文字：安裝什麼、前置需求</td>
+<td><code>pip install chromadb</code></td>
+<td>建議先建虛擬環境，避免套件衝突</td>
+</tr>
+<tr>
+<td align="center"><strong>2</strong></td>
+<td>創建客戶端</td>
+<td>說明文字：這一步在做什麼</td>
+<td><code>import chromadb</code><br><code>client = chromadb.Client()</code></td>
+<td>忘 <code>import</code> 會報 <code>NameError</code></td>
+</tr>
+<tr>
+<td align="center"><strong>3</strong></td>
+<td>創建集合 (Collection)</td>
+<td>集合是存儲嵌入、文檔和元數據的地方，會建立索引以實現高效檢索。</td>
+<td><code>collection = client.create_collection(name=&quot;my_collection&quot;)</code></td>
+<td>名稱重複會報錯，可用 <code>get_or_create_collection</code></td>
+</tr>
+<tr>
+<td align="center"><strong>4</strong></td>
+<td>添加文本文檔</td>
+<td>會自動處理嵌入與索引，每個文檔需唯一 ID。</td>
+<td><code>collection.add(ids=[&quot;id1&quot;], documents=[&quot;doc&quot;])</code></td>
+<td><code>ids</code> 與 <code>documents</code> 長度要一致，ID 不可重複</td>
+</tr>
+<tr>
+<td align="center"><strong>5</strong></td>
+<td>查詢集合</td>
+<td>可使用查詢文本查詢集合，回傳 n 個最相似結果。</td>
+<td><code>results = collection.query(query_texts=[&quot;q&quot;], n_results=2)</code></td>
+<td><code>n_results</code> 不能大於集合內總筆數</td>
+</tr>
+<tr>
+<td align="center"><strong>6</strong></td>
+<td>更新與刪除</td>
+<td>說明文字：修改或移除既有資料</td>
+<td><code>collection.update(ids=[&quot;id1&quot;], documents=[&quot;new&quot;])</code></td>
+<td>更新前確認 ID 存在，否則無效果</td>
+</tr>
+<tr>
+<td align="center"><strong>7</strong></td>
+<td>持久化儲存</td>
+<td>說明文字：把資料存到本地磁碟</td>
+<td><code>client = chromadb.PersistentClient(path=&quot;./db&quot;)</code></td>
+<td>指定 <code>path</code> 才會寫入磁碟，否則僅存記憶體</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>使用重點</strong></p>
+<ul>
+<li><strong>步驟欄</strong>：固定 1～7，不用改。</li>
+<li><strong>重點子標題欄</strong>：填數字旁邊的步驟名稱（例如「安裝」「創建集合」）。</li>
+<li><strong>說明短文欄</strong>：該步驟的簡短說明，可留空。</li>
+<li><strong>代碼塊欄</strong>：表格內無法用三反引號，所以用反引號包單行程式碼；多行用 <code>&lt;br&gt;</code> 換行。</li>
+<li><strong>⚠️ 注意事項 / 常見錯誤欄</strong>：填這一步最容易踩的坑、報錯原因或防呆提醒。</li>
+<li>若某步驟程式碼很長，建議表格只寫一行重點，表格下方再補一個完整 ``` 代碼塊。</li>
+</ul>
+</blockquote>
+<h3 id="這是一個寫步驟流程圖的模板，可以放-‘代碼塊-內文字’"><a href="#這是一個寫步驟流程圖的模板，可以放-‘代碼塊-內文字’" class="headerlink" title="這是一個寫步驟流程圖的模板，可以放 ‘代碼塊+內文字’"></a>這是一個寫步驟流程圖的模板，可以放 ‘代碼塊+內文字’</h3>]]></content>
+      <categories>
+        <category>學習筆記</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
+      <tags>
+        <tag>教學</tag>
+        <tag>網站架設</tag>
+        <tag>tmp模板</tag>
+      </tags>
   </entry>
   <entry>
     <title>1211-MD代碼塊研讀+Tag</title>
@@ -165,8 +266,57 @@
       </tags>
   </entry>
   <entry>
+    <title>my我的第一篇 HeXO 寫的文章</title>
+    <url>/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/</url>
+    <content><![CDATA[<h2 id=""><a href="#" class="headerlink" title=""></a></h2><p>我如何用它  : 指令用法  npx hexo new “我用HEXO寫部落格“  ，要寫標題=title</p>
+<p>什麼是 HEXO ： </p>
+<h3 id="Hexo-簡單一句話"><a href="#Hexo-簡單一句話" class="headerlink" title="Hexo 簡單一句話"></a>Hexo 簡單一句話</h3><p><strong>Hexo 是基於 Node.js 的「靜態部落格框架」</strong>：你用 Markdown（<code>.md</code>）寫文章，下指令，</p>
+<p>它幫你把一堆 md 自動轉成一整組純 HTML 靜態網站，可免費部署到 GitHub Pages 等平台，</p>
+<p>做成屬於你自己的獨立部落格Hexo。</p>
+<h2 id="重點觀念（靜態網站是什麼）"><a href="#重點觀念（靜態網站是什麼）" class="headerlink" title="重點觀念（靜態網站是什麼）"></a>重點觀念（靜態網站是什麼）</h2><p>一般 WordPress 是「動態部落格」：後台有資料庫、伺服器要跑程式；<br>Hexo 是<strong>預先在你本機電腦把全部網頁產生好</strong>（輸出到 <code>public/</code>），上線之後伺服器只需要單純提供 HTML、CSS、圖片，<strong>不用資料庫、速度快、不容易掛掉</strong>Halo。</p>
+<h2 id="你的資料夾-D-HEXO-myblog-myblog-就是一整個-Hexo-專案"><a href="#你的資料夾-D-HEXO-myblog-myblog-就是一整個-Hexo-專案" class="headerlink" title="你的資料夾 D:\HEXO\myblog\myblog 就是一整個 Hexo 專案"></a>你的資料夾 <code>D:\HEXO\myblog\myblog</code> 就是一整個 Hexo 專案</h2><p>流程對應你手上的檔案：</p>
+<ol>
+<li>寫文章：<code>source/_posts/</code> 放你的 <code>.md</code>（就是你剛在問的 Markdown）</li>
+<li>預覽：<code>hexo s</code>，瀏覽器打開 <code>http://localhost:4000</code> 看效果</li>
+<li>產生網頁：<code>hexo g</code> → 輸出到 <code>public/</code></li>
+<li>上線發布：<code>hexo d</code>，一鍵丟到網路上給別人看</li>
+</ol>
+<h2 id="特色"><a href="#特色" class="headerlink" title="特色"></a>特色</h2><p>✅ 原生支援 Markdown（正好就是你現在在研究的）<br>✅ 超多免費主題、插件（評論、搜尋、分類、標籤）<br>✅ 文章就是純 md 檔，<strong>備份、搬移都很方便</strong>，不會被平台綁住<br>✅ 可以放圖片，有內建的文章資源資料夾機制（前面講的 <code>post_asset_folder</code>）</p>
+<h2 id="注意小標題，及-貼圖方法"><a href="#注意小標題，及-貼圖方法" class="headerlink" title="注意小標題，及 貼圖方法"></a>注意小標題，及 貼圖方法</h2><h2 id="這是小標題"><a href="#這是小標題" class="headerlink" title="這是小標題"></a>這是小標題</h2><p>這裡寫內文，支援 <strong>粗體</strong>、<em>斜體</em>、<code>程式碼</code>。</p>
+<ul>
+<li>項目清單 1</li>
+<li>項目清單 2</li>
+</ul>
+<ol>
+<li>編號清單</li>
+<li>第二項  ![貼圖說明][圖片網址]   [URL的文字] [<a href="https://demo.com/">https://demo.com</a> ] 做1個視頻教學= AI自動剪輯視頻</li>
+</ol>
+<p><img src="%E5%9C%96%E7%89%87%E7%B6%B2%E5%9D%80" alt="圖片說明"></p>
+<p><a href="https://example.com/">連結文字</a><br>第 5 步：預覽成果</p>
+<ul>
+<li>雙擊 D:\HEXO\啟動部落格.bat（會開瀏覽器到 <a href="http://localhost:4000/">http://localhost:4000</a> ），或</li>
+<li>手動跑 npx hexo server。<br>改 .md 存檔後，瀏覽器重新整理就會看到新文章。</li>
+</ul>
+<h2 id="圖片測試"><a href="#圖片測試" class="headerlink" title="圖片測試"></a>圖片測試</h2><p>[訴求】：剪輯1條短視頻，要 【去停頓，裁成豎直屏，加字幕，調音量 】 1樣1樣點選到手酸，用 AI 幫我剪，找1個 在Github 上好用的skill. 它給 AII編程助手，裝上1套 Local 的剪輯工具， 有 42個工具。剪切，拼接，去靜音，貼字幕，調色，響度提醒， 用 本地的 ffmpeg , 不上傳素材，不需要 API Key</p>
+<p> </p>
+<p>【用法及好處】： </p>
+<p>#1. 門正對1個mp4 檔案，每次剪輯前，他會先讀出視頻時長（秒數-長度，）分辨率，幀率 fps, 聲道</p>
+]]></content>
+      <categories>
+        <category>學習筆記</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
+      <tags>
+        <tag>教學</tag>
+        <tag>網站架設</tag>
+        <tag>Blog</tag>
+        <tag>Hex</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>my筆記帶上頭部元數據+命名原則</title>
-    <url>/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87/</url>
+    <url>/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87-2-%E5%BE%85%E6%94%B9/</url>
     <content><![CDATA[<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">aleart（” <span class="title class_">Hello</span> <span class="title class_">World</span>“）</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
 
@@ -200,57 +350,273 @@
       </tags>
   </entry>
   <entry>
-    <title>我用HEXO寫部落格</title>
-    <url>/2026/11/30/%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/</url>
-    <content><![CDATA[]]></content>
-  </entry>
-  <entry>
     <title>好用的Skill介紹-自動剪輯視頻</title>
     <url>/2026/11/30/%E5%A5%BD%E7%94%A8%E7%9A%84Skill%E4%BB%8B%E7%B4%B9-%E8%87%AA%E5%8B%95%E5%89%AA%E8%BC%AF%E8%A6%96%E9%A0%BB/</url>
     <content><![CDATA[]]></content>
   </entry>
   <entry>
-    <title>my我的第一篇 HeXO 寫的文章</title>
-    <url>/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/</url>
-    <content><![CDATA[<h2 id="什麼是-HEXO"><a href="#什麼是-HEXO" class="headerlink" title="什麼是 HEXO"></a>什麼是 HEXO</h2><p><img src="file:///C:/Users/PC/Pictures/Typedown/2889984d-e4e8-40fa-92e3-0da7b2df67a2.png" alt="2889984d-e4e8-40fa-92e3-0da7b2df67a2"></p>
-<p>我如何用它  : 指令用法  npx hexo new “我用HEXO寫部落格“  ，要寫標題=title</p>
-<h3 id="Hexo-簡單一句話"><a href="#Hexo-簡單一句話" class="headerlink" title="Hexo 簡單一句話"></a>Hexo 簡單一句話</h3><p><strong>Hexo 是基於 Node.js 的「靜態部落格框架」</strong>：你用 Markdown（<code>.md</code>）寫文章，下指令，</p>
-<p>它幫你把一堆 md 自動轉成一整組純 HTML 靜態網站，可免費部署到 GitHub Pages 等平台，</p>
-<p>做成屬於你自己的獨立部落格Hexo。</p>
-<h2 id="重點觀念（靜態網站是什麼）"><a href="#重點觀念（靜態網站是什麼）" class="headerlink" title="重點觀念（靜態網站是什麼）"></a>重點觀念（靜態網站是什麼）</h2><p>一般 WordPress 是「動態部落格」：後台有資料庫、伺服器要跑程式；<br>Hexo 是<strong>預先在你本機電腦把全部網頁產生好</strong>（輸出到 <code>public/</code>），上線之後伺服器只需要單純提供 HTML、CSS、圖片，<strong>不用資料庫、速度快、不容易掛掉</strong>Halo。</p>
-<h2 id="你的資料夾-D-HEXO-myblog-myblog-就是一整個-Hexo-專案"><a href="#你的資料夾-D-HEXO-myblog-myblog-就是一整個-Hexo-專案" class="headerlink" title="你的資料夾 D:\HEXO\myblog\myblog 就是一整個 Hexo 專案"></a>你的資料夾 <code>D:\HEXO\myblog\myblog</code> 就是一整個 Hexo 專案</h2><p>流程對應你手上的檔案：</p>
-<ol>
-<li>寫文章：<code>source/_posts/</code> 放你的 <code>.md</code>（就是你剛在問的 Markdown）</li>
-<li>預覽：<code>hexo s</code>，瀏覽器打開 <code>http://localhost:4000</code> 看效果</li>
-<li>產生網頁：<code>hexo g</code> → 輸出到 <code>public/</code></li>
-<li>上線發布：<code>hexo d</code>，一鍵丟到網路上給別人看</li>
-</ol>
-<h2 id="特色"><a href="#特色" class="headerlink" title="特色"></a>特色</h2><p>✅ 原生支援 Markdown（正好就是你現在在研究的）<br>✅ 超多免費主題、插件（評論、搜尋、分類、標籤）<br>✅ 文章就是純 md 檔，<strong>備份、搬移都很方便</strong>，不會被平台綁住<br>✅ 可以放圖片，有內建的文章資源資料夾機制（前面講的 <code>post_asset_folder</code>）</p>
-<h2 id="注意小標題，及-貼圖方法"><a href="#注意小標題，及-貼圖方法" class="headerlink" title="注意小標題，及 貼圖方法"></a>注意小標題，及 貼圖方法</h2><h2 id="這是小標題"><a href="#這是小標題" class="headerlink" title="這是小標題"></a>這是小標題</h2><p>這裡寫內文，支援 <strong>粗體</strong>、<em>斜體</em>、<code>程式碼</code>。</p>
-<ul>
-<li>項目清單 1</li>
-<li>項目清單 2</li>
+    <title>TODo-UI 功能開發追踪表</title>
+    <url>/2026/12/14/TodoList/Todo-BLE%20%E8%97%8D%E7%89%99%E7%86%B1%E6%84%9F%E6%87%89%E6%A8%99%E7%B1%A4%E6%89%93%E5%8D%B0%E7%B6%B2%E9%A0%81%E7%89%88/</url>
+    <content><![CDATA[<h1 id=""><a href="#" class="headerlink" title=""></a></h1><h1 id="UI-與功能表開發追蹤清單"><a href="#UI-與功能表開發追蹤清單" class="headerlink" title="UI 與功能表開發追蹤清單"></a>UI 與功能表開發追蹤清單</h1><blockquote>
+<p>用途：頁面、元件、選單流程、UI 稿、功能開發進度追蹤<br>規則：H1 大模組｜H2 頁面/功能群｜H3 單項功能｜每項可放圖片、參考 URL、待辦狀態</p>
+</blockquote>
+<h2 id="目錄-Index"><a href="#目錄-Index" class="headerlink" title="目錄 Index"></a>目錄 Index</h2><ul>
+<li><a href="#1-%E7%99%BB%E5%85%A5--%E5%B8%B3%E8%99%9F%E6%A8%A1%E7%B5%84">1. 登入 / 帳號模組</a></li>
+<li><a href="#11-%E7%99%BB%E5%85%A5%E9%A0%81">1.1 登入頁</a></li>
+<li><a href="#111-%E5%B8%B3%E5%AF%86%E7%99%BB%E5%85%A5%E8%A1%A8%E5%96%AE">1.1.1 帳密登入表單</a></li>
+<li><a href="#112-%E5%BF%98%E8%A8%98%E5%AF%86%E7%A2%BC%E6%B5%81%E7%A8%8B">1.1.2 忘記密碼流程</a></li>
+<li><a href="#12-%E6%9C%83%E5%93%A1%E8%B3%87%E8%A8%8A%E9%A0%81">1.2 會員資訊頁</a></li>
+<li><a href="#2-%E4%B8%BB%E5%8A%9F%E8%83%BD%E9%81%B8%E5%96%AE">2. 主功能選單</a></li>
+<li><a href="#21-%E5%81%B4%E9%82%8A%E5%B0%8E%E8%A6%BD%E9%81%B8%E5%96%AE">2.1 側邊導覽選單</a></li>
+<li><a href="#211-%E9%81%B8%E5%96%AE%E6%94%B6%E5%90%88%E5%B1%95%E9%96%8B">2.1.1 選單收合/展開</a></li>
+<li><a href="#212-%E6%AC%8A%E9%99%90%E9%A1%AF%E7%A4%BA%E6%8E%A7%E5%88%B6">2.1.2 權限顯示控制</a></li>
+<li><a href="#22-%E9%A0%82%E9%83%A8%E5%B0%8E%E8%A6%BD%E5%88%97">2.2 頂部導覽列</a></li>
+<li><a href="#3-%E5%88%97%E8%A1%A8%E9%A0%81%E6%A8%A1%E7%B5%84">3. 列表頁模組</a></li>
+<li><a href="#31-%E8%B3%87%E6%96%99%E8%A1%A8%E6%A0%BC%E9%80%9A%E7%94%A8%E5%85%83%E4%BB%B6">3.1 資料表格通用元件</a></li>
+<li><a href="#311-%E7%AF%A9%E9%81%B8%E5%8D%80">3.1.1 篩選區</a></li>
+<li><a href="#312-%E5%88%86%E9%A0%81%E6%8E%A7%E5%88%B6">3.1.2 分頁控制</a></li>
 </ul>
-<ol>
-<li>編號清單</li>
-<li>第二項  ![貼圖說明][圖片網址]   [URL的文字] [<a href="https://demo.com/">https://demo.com</a> ] 做1個視頻教學= AI自動剪輯視頻</li>
-</ol>
-<p><img src="%E5%9C%96%E7%89%87%E7%B6%B2%E5%9D%80" alt="圖片說明"></p>
-<p><a href="https://example.com/">連結文字</a><br>第 5 步：預覽成果</p>
-<ul>
-<li>雙擊 D:\HEXO\啟動部落格.bat（會開瀏覽器到 <a href="http://localhost:4000/">http://localhost:4000</a> ），或</li>
-<li>手動跑 npx hexo server。<br>改 .md 存檔後，瀏覽器重新整理就會看到新文章。</li>
+<hr>
+<h1 id="1-登入-帳號模組"><a href="#1-登入-帳號模組" class="headerlink" title="1. 登入 / 帳號模組"></a>1. 登入 / 帳號模組</h1><p>狀態：🟡 開發中｜負責人：｜預計完成：</p>
+<h2 id="1-1-登入頁"><a href="#1-1-登入頁" class="headerlink" title="1.1 登入頁"></a>1.1 登入頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="登入頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-1-1-帳密登入表單"><a href="#1-1-1-帳密登入表單" class="headerlink" title="1.1.1 帳密登入表單"></a>1.1.1 帳密登入表單</h3><ul>
+<li><input disabled="" type="checkbox"> 欄位驗證：帳號格式</li>
+<li><input disabled="" type="checkbox"> 欄位驗證：密碼規則</li>
+<li><input disabled="" type="checkbox"> 錯誤提示樣式</li>
+<li><input disabled="" type="checkbox"> 登入 API 串接<br>備註：</li>
 </ul>
-<h2 id="圖片測試"><a href="#圖片測試" class="headerlink" title="圖片測試"></a>圖片測試</h2><p>[訴求】：剪輯1條短視頻，要 【去停頓，裁成豎直屏，加字幕，調音量 】 1樣1樣點選到手酸，用 AI 幫我剪，找1個 在Github 上好用的skill. 它給 AII編程助手，裝上1套 Local 的剪輯工具， 有 42個工具。剪切，拼接，去靜音，貼字幕，調色，響度提醒， 用 本地的 ffmpeg , 不上傳素材，不需要 API Key</p>
-<p> </p>
-<p>【用法及好處】： </p>
-<p>#1. 門正對1個mp4 檔案，每次剪輯前，他會先讀出視頻時長（秒數-長度，）分辨率，幀率 fps, 聲道</p>
+<h3 id="1-1-2-忘記密碼流程"><a href="#1-1-2-忘記密碼流程" class="headerlink" title="1.1.2 忘記密碼流程"></a>1.1.2 忘記密碼流程</h3><ul>
+<li><input disabled="" type="checkbox"> 輸入信箱送出驗證信</li>
+<li><input disabled="" type="checkbox"> 重設密碼頁面 UI</li>
+<li><input disabled="" type="checkbox"> 重設成功回饋<br>備註：</li>
+</ul>
+<h2 id="1-2-會員資訊頁"><a href="#1-2-會員資訊頁" class="headerlink" title="1.2 會員資訊頁"></a>1.2 會員資訊頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="會員資訊頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-2-1-基本資料編輯"><a href="#1-2-1-基本資料編輯" class="headerlink" title="1.2.1 基本資料編輯"></a>1.2.1 基本資料編輯</h3><ul>
+<li><input disabled="" type="checkbox"> 讀取個人資料</li>
+<li><input disabled="" type="checkbox"> 表單儲存更新<br>備註：</li>
+</ul>
+<hr>
+<h1 id="2-主功能選單"><a href="#2-主功能選單" class="headerlink" title="2. 主功能選單"></a>2. 主功能選單</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="2-1-側邊導覽選單"><a href="#2-1-側邊導覽選單" class="headerlink" title="2.1 側邊導覽選單"></a>2.1 側邊導覽選單</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="側邊選單 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-1-1-選單收合展開"><a href="#2-1-1-選單收合展開" class="headerlink" title="2.1.1 選單收合展開"></a>2.1.1 選單收合展開</h3><ul>
+<li><input disabled="" type="checkbox"> 點擊收合動畫</li>
+<li><input disabled="" type="checkbox"> 記住使用者收合狀態<br>備註：</li>
+</ul>
+<h3 id="2-1-2-權限顯示控制"><a href="#2-1-2-權限顯示控制" class="headerlink" title="2.1.2 權限顯示控制"></a>2.1.2 權限顯示控制</h3><ul>
+<li><input disabled="" type="checkbox"> 依角色隱藏選項</li>
+<li><input disabled="" type="checkbox"> 無權限導向處理<br>備註：</li>
+</ul>
+<h2 id="2-2-頂部導覽列"><a href="#2-2-頂部導覽列" class="headerlink" title="2.2 頂部導覽列"></a>2.2 頂部導覽列</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="頂部導覽列 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-2-1-通知圖標"><a href="#2-2-1-通知圖標" class="headerlink" title="2.2.1 通知圖標"></a>2.2.1 通知圖標</h3><ul>
+<li><input disabled="" type="checkbox"> 未讀數量標記</li>
+<li><input disabled="" type="checkbox"> 通知下拉面板<br>備註：</li>
+</ul>
+<hr>
+<h1 id="3-列表頁模組"><a href="#3-列表頁模組" class="headerlink" title="3. 列表頁模組"></a>3. 列表頁模組</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="3-1-資料表格通用元件"><a href="#3-1-資料表格通用元件" class="headerlink" title="3.1 資料表格通用元件"></a>3.1 資料表格通用元件</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="表格 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="3-1-1-篩選區"><a href="#3-1-1-篩選區" class="headerlink" title="3.1.1 篩選區"></a>3.1.1 篩選區</h3><ul>
+<li><input disabled="" type="checkbox"> 多條件篩選</li>
+<li><input disabled="" type="checkbox"> 重置按鈕<br>備註：</li>
+</ul>
+<h3 id="3-1-2-分頁控制"><a href="#3-1-2-分頁控制" class="headerlink" title="3.1.2 分頁控制"></a>3.1.2 分頁控制</h3><ul>
+<li><input disabled="" type="checkbox"> 頁碼切換</li>
+<li><input disabled="" type="checkbox"> 每頁筆數切換<br>備註：</li>
+</ul>
+<hr>
+<h2 id="狀態定義（可自訂）"><a href="#狀態定義（可自訂）" class="headerlink" title="狀態定義（可自訂）"></a>狀態定義（可自訂）</h2><ul>
+<li>⚪ 待開發</li>
+<li>🟡 進行中</li>
+<li>🟢 完成</li>
+<li>🔴 阻礙 / 待確認</li>
+<li>🟣 審核中</li>
+</ul>
+<h2 id="快速新增一組範本片段"><a href="#快速新增一組範本片段" class="headerlink" title="快速新增一組範本片段"></a>快速新增一組範本片段</h2><figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line"><span class="section">## X.X 頁面名稱</span></span><br><span class="line">UI 稿：</span><br><span class="line">![<span class="string">頁面 UI</span>](<span class="link">https://放圖片URL</span>)</span><br><span class="line">參考文件：[<span class="string">參考連結</span>](<span class="link">https://xxx</span>)</span><br><span class="line"><span class="section">### X.X.X 功能項目</span></span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 1</span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 2</span><br><span class="line">備註：</span><br></pre></td></tr></table></figure>
 ]]></content>
+      <categories>
+        <category>學習筆記</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
       <tags>
-        <tag>Hex</tag>
-        <tag>教學</tag>
-        <tag>網站架設</tag>
-        <tag>Blog</tag>
+        <tag>Todo</tag>
+        <tag>myJob</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>TODo-UI 功能開發追踪表</title>
+    <url>/2026/12/14/TodoList/Todo-tmp/</url>
+    <content><![CDATA[<h1 id=""><a href="#" class="headerlink" title=""></a></h1><h1 id="UI-與功能表開發追蹤清單"><a href="#UI-與功能表開發追蹤清單" class="headerlink" title="UI 與功能表開發追蹤清單"></a>UI 與功能表開發追蹤清單</h1><blockquote>
+<p>用途：頁面、元件、選單流程、UI 稿、功能開發進度追蹤<br>規則：H1 大模組｜H2 頁面/功能群｜H3 單項功能｜每項可放圖片、參考 URL、待辦狀態</p>
+</blockquote>
+<h2 id="目錄-Index"><a href="#目錄-Index" class="headerlink" title="目錄 Index"></a>目錄 Index</h2><ul>
+<li><a href="#1-%E7%99%BB%E5%85%A5--%E5%B8%B3%E8%99%9F%E6%A8%A1%E7%B5%84">1. 登入 / 帳號模組</a></li>
+<li><a href="#11-%E7%99%BB%E5%85%A5%E9%A0%81">1.1 登入頁</a></li>
+<li><a href="#111-%E5%B8%B3%E5%AF%86%E7%99%BB%E5%85%A5%E8%A1%A8%E5%96%AE">1.1.1 帳密登入表單</a></li>
+<li><a href="#112-%E5%BF%98%E8%A8%98%E5%AF%86%E7%A2%BC%E6%B5%81%E7%A8%8B">1.1.2 忘記密碼流程</a></li>
+<li><a href="#12-%E6%9C%83%E5%93%A1%E8%B3%87%E8%A8%8A%E9%A0%81">1.2 會員資訊頁</a></li>
+<li><a href="#2-%E4%B8%BB%E5%8A%9F%E8%83%BD%E9%81%B8%E5%96%AE">2. 主功能選單</a></li>
+<li><a href="#21-%E5%81%B4%E9%82%8A%E5%B0%8E%E8%A6%BD%E9%81%B8%E5%96%AE">2.1 側邊導覽選單</a></li>
+<li><a href="#211-%E9%81%B8%E5%96%AE%E6%94%B6%E5%90%88%E5%B1%95%E9%96%8B">2.1.1 選單收合/展開</a></li>
+<li><a href="#212-%E6%AC%8A%E9%99%90%E9%A1%AF%E7%A4%BA%E6%8E%A7%E5%88%B6">2.1.2 權限顯示控制</a></li>
+<li><a href="#22-%E9%A0%82%E9%83%A8%E5%B0%8E%E8%A6%BD%E5%88%97">2.2 頂部導覽列</a></li>
+<li><a href="#3-%E5%88%97%E8%A1%A8%E9%A0%81%E6%A8%A1%E7%B5%84">3. 列表頁模組</a></li>
+<li><a href="#31-%E8%B3%87%E6%96%99%E8%A1%A8%E6%A0%BC%E9%80%9A%E7%94%A8%E5%85%83%E4%BB%B6">3.1 資料表格通用元件</a></li>
+<li><a href="#311-%E7%AF%A9%E9%81%B8%E5%8D%80">3.1.1 篩選區</a></li>
+<li><a href="#312-%E5%88%86%E9%A0%81%E6%8E%A7%E5%88%B6">3.1.2 分頁控制</a></li>
+</ul>
+<hr>
+<h1 id="1-登入-帳號模組"><a href="#1-登入-帳號模組" class="headerlink" title="1. 登入 / 帳號模組"></a>1. 登入 / 帳號模組</h1><p>狀態：🟡 開發中｜負責人：｜預計完成：</p>
+<h2 id="1-1-登入頁"><a href="#1-1-登入頁" class="headerlink" title="1.1 登入頁"></a>1.1 登入頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="登入頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-1-1-帳密登入表單"><a href="#1-1-1-帳密登入表單" class="headerlink" title="1.1.1 帳密登入表單"></a>1.1.1 帳密登入表單</h3><ul>
+<li><input disabled="" type="checkbox"> 欄位驗證：帳號格式</li>
+<li><input disabled="" type="checkbox"> 欄位驗證：密碼規則</li>
+<li><input disabled="" type="checkbox"> 錯誤提示樣式</li>
+<li><input disabled="" type="checkbox"> 登入 API 串接<br>備註：</li>
+</ul>
+<h3 id="1-1-2-忘記密碼流程"><a href="#1-1-2-忘記密碼流程" class="headerlink" title="1.1.2 忘記密碼流程"></a>1.1.2 忘記密碼流程</h3><ul>
+<li><input disabled="" type="checkbox"> 輸入信箱送出驗證信</li>
+<li><input disabled="" type="checkbox"> 重設密碼頁面 UI</li>
+<li><input disabled="" type="checkbox"> 重設成功回饋<br>備註：</li>
+</ul>
+<h2 id="1-2-會員資訊頁"><a href="#1-2-會員資訊頁" class="headerlink" title="1.2 會員資訊頁"></a>1.2 會員資訊頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="會員資訊頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-2-1-基本資料編輯"><a href="#1-2-1-基本資料編輯" class="headerlink" title="1.2.1 基本資料編輯"></a>1.2.1 基本資料編輯</h3><ul>
+<li><input disabled="" type="checkbox"> 讀取個人資料</li>
+<li><input disabled="" type="checkbox"> 表單儲存更新<br>備註：</li>
+</ul>
+<hr>
+<h1 id="2-主功能選單"><a href="#2-主功能選單" class="headerlink" title="2. 主功能選單"></a>2. 主功能選單</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="2-1-側邊導覽選單"><a href="#2-1-側邊導覽選單" class="headerlink" title="2.1 側邊導覽選單"></a>2.1 側邊導覽選單</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="側邊選單 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-1-1-選單收合展開"><a href="#2-1-1-選單收合展開" class="headerlink" title="2.1.1 選單收合展開"></a>2.1.1 選單收合展開</h3><ul>
+<li><input disabled="" type="checkbox"> 點擊收合動畫</li>
+<li><input disabled="" type="checkbox"> 記住使用者收合狀態<br>備註：</li>
+</ul>
+<h3 id="2-1-2-權限顯示控制"><a href="#2-1-2-權限顯示控制" class="headerlink" title="2.1.2 權限顯示控制"></a>2.1.2 權限顯示控制</h3><ul>
+<li><input disabled="" type="checkbox"> 依角色隱藏選項</li>
+<li><input disabled="" type="checkbox"> 無權限導向處理<br>備註：</li>
+</ul>
+<h2 id="2-2-頂部導覽列"><a href="#2-2-頂部導覽列" class="headerlink" title="2.2 頂部導覽列"></a>2.2 頂部導覽列</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="頂部導覽列 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-2-1-通知圖標"><a href="#2-2-1-通知圖標" class="headerlink" title="2.2.1 通知圖標"></a>2.2.1 通知圖標</h3><ul>
+<li><input disabled="" type="checkbox"> 未讀數量標記</li>
+<li><input disabled="" type="checkbox"> 通知下拉面板<br>備註：</li>
+</ul>
+<hr>
+<h1 id="3-列表頁模組"><a href="#3-列表頁模組" class="headerlink" title="3. 列表頁模組"></a>3. 列表頁模組</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="3-1-資料表格通用元件"><a href="#3-1-資料表格通用元件" class="headerlink" title="3.1 資料表格通用元件"></a>3.1 資料表格通用元件</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="表格 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="3-1-1-篩選區"><a href="#3-1-1-篩選區" class="headerlink" title="3.1.1 篩選區"></a>3.1.1 篩選區</h3><ul>
+<li><input disabled="" type="checkbox"> 多條件篩選</li>
+<li><input disabled="" type="checkbox"> 重置按鈕<br>備註：</li>
+</ul>
+<h3 id="3-1-2-分頁控制"><a href="#3-1-2-分頁控制" class="headerlink" title="3.1.2 分頁控制"></a>3.1.2 分頁控制</h3><ul>
+<li><input disabled="" type="checkbox"> 頁碼切換</li>
+<li><input disabled="" type="checkbox"> 每頁筆數切換<br>備註：</li>
+</ul>
+<hr>
+<h2 id="狀態定義（可自訂）"><a href="#狀態定義（可自訂）" class="headerlink" title="狀態定義（可自訂）"></a>狀態定義（可自訂）</h2><ul>
+<li>⚪ 待開發</li>
+<li>🟡 進行中</li>
+<li>🟢 完成</li>
+<li>🔴 阻礙 / 待確認</li>
+<li>🟣 審核中</li>
+</ul>
+<h2 id="快速新增一組範本片段"><a href="#快速新增一組範本片段" class="headerlink" title="快速新增一組範本片段"></a>快速新增一組範本片段</h2><figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line"><span class="section">## X.X 頁面名稱</span></span><br><span class="line">UI 稿：</span><br><span class="line">![<span class="string">頁面 UI</span>](<span class="link">https://放圖片URL</span>)</span><br><span class="line">參考文件：[<span class="string">參考連結</span>](<span class="link">https://xxx</span>)</span><br><span class="line"><span class="section">### X.X.X 功能項目</span></span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 1</span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 2</span><br><span class="line">備註：</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>學習筆記</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
+      <tags>
+        <tag>Todo</tag>
+        <tag>myJob</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>TODo-UI 功能開發追踪表</title>
+    <url>/2026/12/14/Todo-BLE%20%E8%97%8D%E7%89%99%E7%86%B1%E6%84%9F%E6%87%89%E6%A8%99%E7%B1%A4%E6%89%93%E5%8D%B0%E7%B6%B2%E9%A0%81%E7%89%88/</url>
+    <content><![CDATA[<h1 id=""><a href="#" class="headerlink" title=""></a></h1><h1 id="UI-與功能表開發追蹤清單"><a href="#UI-與功能表開發追蹤清單" class="headerlink" title="UI 與功能表開發追蹤清單"></a>UI 與功能表開發追蹤清單</h1><blockquote>
+<p>用途：頁面、元件、選單流程、UI 稿、功能開發進度追蹤<br>規則：H1 大模組｜H2 頁面/功能群｜H3 單項功能｜每項可放圖片、參考 URL、待辦狀態</p>
+</blockquote>
+<h2 id="目錄-Index"><a href="#目錄-Index" class="headerlink" title="目錄 Index"></a>目錄 Index</h2><ul>
+<li><a href="#1-%E7%99%BB%E5%85%A5--%E5%B8%B3%E8%99%9F%E6%A8%A1%E7%B5%84">1. 登入 / 帳號模組</a></li>
+<li><a href="#11-%E7%99%BB%E5%85%A5%E9%A0%81">1.1 登入頁</a></li>
+<li><a href="#111-%E5%B8%B3%E5%AF%86%E7%99%BB%E5%85%A5%E8%A1%A8%E5%96%AE">1.1.1 帳密登入表單</a></li>
+<li><a href="#112-%E5%BF%98%E8%A8%98%E5%AF%86%E7%A2%BC%E6%B5%81%E7%A8%8B">1.1.2 忘記密碼流程</a></li>
+<li><a href="#12-%E6%9C%83%E5%93%A1%E8%B3%87%E8%A8%8A%E9%A0%81">1.2 會員資訊頁</a></li>
+<li><a href="#2-%E4%B8%BB%E5%8A%9F%E8%83%BD%E9%81%B8%E5%96%AE">2. 主功能選單</a></li>
+<li><a href="#21-%E5%81%B4%E9%82%8A%E5%B0%8E%E8%A6%BD%E9%81%B8%E5%96%AE">2.1 側邊導覽選單</a></li>
+<li><a href="#211-%E9%81%B8%E5%96%AE%E6%94%B6%E5%90%88%E5%B1%95%E9%96%8B">2.1.1 選單收合/展開</a></li>
+<li><a href="#212-%E6%AC%8A%E9%99%90%E9%A1%AF%E7%A4%BA%E6%8E%A7%E5%88%B6">2.1.2 權限顯示控制</a></li>
+<li><a href="#22-%E9%A0%82%E9%83%A8%E5%B0%8E%E8%A6%BD%E5%88%97">2.2 頂部導覽列</a></li>
+<li><a href="#3-%E5%88%97%E8%A1%A8%E9%A0%81%E6%A8%A1%E7%B5%84">3. 列表頁模組</a></li>
+<li><a href="#31-%E8%B3%87%E6%96%99%E8%A1%A8%E6%A0%BC%E9%80%9A%E7%94%A8%E5%85%83%E4%BB%B6">3.1 資料表格通用元件</a></li>
+<li><a href="#311-%E7%AF%A9%E9%81%B8%E5%8D%80">3.1.1 篩選區</a></li>
+<li><a href="#312-%E5%88%86%E9%A0%81%E6%8E%A7%E5%88%B6">3.1.2 分頁控制</a></li>
+</ul>
+<hr>
+<h1 id="1-登入-帳號模組"><a href="#1-登入-帳號模組" class="headerlink" title="1. 登入 / 帳號模組"></a>1. 登入 / 帳號模組</h1><p>狀態：🟡 開發中｜負責人：｜預計完成：</p>
+<h2 id="1-1-登入頁"><a href="#1-1-登入頁" class="headerlink" title="1.1 登入頁"></a>1.1 登入頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="登入頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-1-1-帳密登入表單"><a href="#1-1-1-帳密登入表單" class="headerlink" title="1.1.1 帳密登入表單"></a>1.1.1 帳密登入表單</h3><ul>
+<li><input disabled="" type="checkbox"> 欄位驗證：帳號格式</li>
+<li><input disabled="" type="checkbox"> 欄位驗證：密碼規則</li>
+<li><input disabled="" type="checkbox"> 錯誤提示樣式</li>
+<li><input disabled="" type="checkbox"> 登入 API 串接<br>備註：</li>
+</ul>
+<h3 id="1-1-2-忘記密碼流程"><a href="#1-1-2-忘記密碼流程" class="headerlink" title="1.1.2 忘記密碼流程"></a>1.1.2 忘記密碼流程</h3><ul>
+<li><input disabled="" type="checkbox"> 輸入信箱送出驗證信</li>
+<li><input disabled="" type="checkbox"> 重設密碼頁面 UI</li>
+<li><input disabled="" type="checkbox"> 重設成功回饋<br>備註：</li>
+</ul>
+<h2 id="1-2-會員資訊頁"><a href="#1-2-會員資訊頁" class="headerlink" title="1.2 會員資訊頁"></a>1.2 會員資訊頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="會員資訊頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-2-1-基本資料編輯"><a href="#1-2-1-基本資料編輯" class="headerlink" title="1.2.1 基本資料編輯"></a>1.2.1 基本資料編輯</h3><ul>
+<li><input disabled="" type="checkbox"> 讀取個人資料</li>
+<li><input disabled="" type="checkbox"> 表單儲存更新<br>備註：</li>
+</ul>
+<hr>
+<h1 id="2-主功能選單"><a href="#2-主功能選單" class="headerlink" title="2. 主功能選單"></a>2. 主功能選單</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="2-1-側邊導覽選單"><a href="#2-1-側邊導覽選單" class="headerlink" title="2.1 側邊導覽選單"></a>2.1 側邊導覽選單</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="側邊選單 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-1-1-選單收合展開"><a href="#2-1-1-選單收合展開" class="headerlink" title="2.1.1 選單收合展開"></a>2.1.1 選單收合展開</h3><ul>
+<li><input disabled="" type="checkbox"> 點擊收合動畫</li>
+<li><input disabled="" type="checkbox"> 記住使用者收合狀態<br>備註：</li>
+</ul>
+<h3 id="2-1-2-權限顯示控制"><a href="#2-1-2-權限顯示控制" class="headerlink" title="2.1.2 權限顯示控制"></a>2.1.2 權限顯示控制</h3><ul>
+<li><input disabled="" type="checkbox"> 依角色隱藏選項</li>
+<li><input disabled="" type="checkbox"> 無權限導向處理<br>備註：</li>
+</ul>
+<h2 id="2-2-頂部導覽列"><a href="#2-2-頂部導覽列" class="headerlink" title="2.2 頂部導覽列"></a>2.2 頂部導覽列</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="頂部導覽列 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-2-1-通知圖標"><a href="#2-2-1-通知圖標" class="headerlink" title="2.2.1 通知圖標"></a>2.2.1 通知圖標</h3><ul>
+<li><input disabled="" type="checkbox"> 未讀數量標記</li>
+<li><input disabled="" type="checkbox"> 通知下拉面板<br>備註：</li>
+</ul>
+<hr>
+<h1 id="3-列表頁模組"><a href="#3-列表頁模組" class="headerlink" title="3. 列表頁模組"></a>3. 列表頁模組</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="3-1-資料表格通用元件"><a href="#3-1-資料表格通用元件" class="headerlink" title="3.1 資料表格通用元件"></a>3.1 資料表格通用元件</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="表格 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="3-1-1-篩選區"><a href="#3-1-1-篩選區" class="headerlink" title="3.1.1 篩選區"></a>3.1.1 篩選區</h3><ul>
+<li><input disabled="" type="checkbox"> 多條件篩選</li>
+<li><input disabled="" type="checkbox"> 重置按鈕<br>備註：</li>
+</ul>
+<h3 id="3-1-2-分頁控制"><a href="#3-1-2-分頁控制" class="headerlink" title="3.1.2 分頁控制"></a>3.1.2 分頁控制</h3><ul>
+<li><input disabled="" type="checkbox"> 頁碼切換</li>
+<li><input disabled="" type="checkbox"> 每頁筆數切換<br>備註：</li>
+</ul>
+<hr>
+<h2 id="狀態定義（可自訂）"><a href="#狀態定義（可自訂）" class="headerlink" title="狀態定義（可自訂）"></a>狀態定義（可自訂）</h2><ul>
+<li>⚪ 待開發</li>
+<li>🟡 進行中</li>
+<li>🟢 完成</li>
+<li>🔴 阻礙 / 待確認</li>
+<li>🟣 審核中</li>
+</ul>
+<h2 id="快速新增一組範本片段"><a href="#快速新增一組範本片段" class="headerlink" title="快速新增一組範本片段"></a>快速新增一組範本片段</h2><figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line"><span class="section">## X.X 頁面名稱</span></span><br><span class="line">UI 稿：</span><br><span class="line">![<span class="string">頁面 UI</span>](<span class="link">https://放圖片URL</span>)</span><br><span class="line">參考文件：[<span class="string">參考連結</span>](<span class="link">https://xxx</span>)</span><br><span class="line"><span class="section">### X.X.X 功能項目</span></span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 1</span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 2</span><br><span class="line">備註：</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>UI</category>
+        <category>APP功能表</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
+      <tags>
+        <tag>Todo</tag>
+        <tag>myJob</tag>
       </tags>
   </entry>
 </search>
