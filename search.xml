@@ -112,9 +112,93 @@
     <content><![CDATA[]]></content>
   </entry>
   <entry>
-    <title>我的第一个页面</title>
-    <url>/2021/07/08/my1blog/</url>
-    <content><![CDATA[<h1 id="这是第一个网页"><a href="#这是第一个网页" class="headerlink" title="这是第一个网页"></a>这是第一个网页</h1><h2 id="为什么要写一个网页"><a href="#为什么要写一个网页" class="headerlink" title="为什么要写一个网页"></a>为什么要写一个网页</h2><h2 id="为什么要建立个人网页"><a href="#为什么要建立个人网页" class="headerlink" title="为什么要建立个人网页"></a>为什么要建立个人网页</h2>]]></content>
+    <title>TODo-UI 功能開發追踪表</title>
+    <url>/2026/12/14/Todo-BLE%20%E8%97%8D%E7%89%99%E7%86%B1%E6%84%9F%E6%87%89%E6%A8%99%E7%B1%A4%E6%89%93%E5%8D%B0%E7%B6%B2%E9%A0%81%E7%89%88/</url>
+    <content><![CDATA[<h1 id=""><a href="#" class="headerlink" title=""></a></h1><h1 id="UI-與功能表開發追蹤清單"><a href="#UI-與功能表開發追蹤清單" class="headerlink" title="UI 與功能表開發追蹤清單"></a>UI 與功能表開發追蹤清單</h1><blockquote>
+<p>用途：頁面、元件、選單流程、UI 稿、功能開發進度追蹤<br>規則：H1 大模組｜H2 頁面/功能群｜H3 單項功能｜每項可放圖片、參考 URL、待辦狀態</p>
+</blockquote>
+<h2 id="目錄-Index"><a href="#目錄-Index" class="headerlink" title="目錄 Index"></a>目錄 Index</h2><ul>
+<li><a href="#1-%E7%99%BB%E5%85%A5--%E5%B8%B3%E8%99%9F%E6%A8%A1%E7%B5%84">1. 登入 / 帳號模組</a></li>
+<li><a href="#11-%E7%99%BB%E5%85%A5%E9%A0%81">1.1 登入頁</a></li>
+<li><a href="#111-%E5%B8%B3%E5%AF%86%E7%99%BB%E5%85%A5%E8%A1%A8%E5%96%AE">1.1.1 帳密登入表單</a></li>
+<li><a href="#112-%E5%BF%98%E8%A8%98%E5%AF%86%E7%A2%BC%E6%B5%81%E7%A8%8B">1.1.2 忘記密碼流程</a></li>
+<li><a href="#12-%E6%9C%83%E5%93%A1%E8%B3%87%E8%A8%8A%E9%A0%81">1.2 會員資訊頁</a></li>
+<li><a href="#2-%E4%B8%BB%E5%8A%9F%E8%83%BD%E9%81%B8%E5%96%AE">2. 主功能選單</a></li>
+<li><a href="#21-%E5%81%B4%E9%82%8A%E5%B0%8E%E8%A6%BD%E9%81%B8%E5%96%AE">2.1 側邊導覽選單</a></li>
+<li><a href="#211-%E9%81%B8%E5%96%AE%E6%94%B6%E5%90%88%E5%B1%95%E9%96%8B">2.1.1 選單收合/展開</a></li>
+<li><a href="#212-%E6%AC%8A%E9%99%90%E9%A1%AF%E7%A4%BA%E6%8E%A7%E5%88%B6">2.1.2 權限顯示控制</a></li>
+<li><a href="#22-%E9%A0%82%E9%83%A8%E5%B0%8E%E8%A6%BD%E5%88%97">2.2 頂部導覽列</a></li>
+<li><a href="#3-%E5%88%97%E8%A1%A8%E9%A0%81%E6%A8%A1%E7%B5%84">3. 列表頁模組</a></li>
+<li><a href="#31-%E8%B3%87%E6%96%99%E8%A1%A8%E6%A0%BC%E9%80%9A%E7%94%A8%E5%85%83%E4%BB%B6">3.1 資料表格通用元件</a></li>
+<li><a href="#311-%E7%AF%A9%E9%81%B8%E5%8D%80">3.1.1 篩選區</a></li>
+<li><a href="#312-%E5%88%86%E9%A0%81%E6%8E%A7%E5%88%B6">3.1.2 分頁控制</a></li>
+</ul>
+<hr>
+<h1 id="1-登入-帳號模組"><a href="#1-登入-帳號模組" class="headerlink" title="1. 登入 / 帳號模組"></a>1. 登入 / 帳號模組</h1><p>狀態：🟡 開發中｜負責人：｜預計完成：</p>
+<h2 id="1-1-登入頁"><a href="#1-1-登入頁" class="headerlink" title="1.1 登入頁"></a>1.1 登入頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="登入頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-1-1-帳密登入表單"><a href="#1-1-1-帳密登入表單" class="headerlink" title="1.1.1 帳密登入表單"></a>1.1.1 帳密登入表單</h3><ul>
+<li><input disabled="" type="checkbox"> 欄位驗證：帳號格式</li>
+<li><input disabled="" type="checkbox"> 欄位驗證：密碼規則</li>
+<li><input disabled="" type="checkbox"> 錯誤提示樣式</li>
+<li><input disabled="" type="checkbox"> 登入 API 串接<br>備註：</li>
+</ul>
+<h3 id="1-1-2-忘記密碼流程"><a href="#1-1-2-忘記密碼流程" class="headerlink" title="1.1.2 忘記密碼流程"></a>1.1.2 忘記密碼流程</h3><ul>
+<li><input disabled="" type="checkbox"> 輸入信箱送出驗證信</li>
+<li><input disabled="" type="checkbox"> 重設密碼頁面 UI</li>
+<li><input disabled="" type="checkbox"> 重設成功回饋<br>備註：</li>
+</ul>
+<h2 id="1-2-會員資訊頁"><a href="#1-2-會員資訊頁" class="headerlink" title="1.2 會員資訊頁"></a>1.2 會員資訊頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="會員資訊頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="1-2-1-基本資料編輯"><a href="#1-2-1-基本資料編輯" class="headerlink" title="1.2.1 基本資料編輯"></a>1.2.1 基本資料編輯</h3><ul>
+<li><input disabled="" type="checkbox"> 讀取個人資料</li>
+<li><input disabled="" type="checkbox"> 表單儲存更新<br>備註：</li>
+</ul>
+<hr>
+<h1 id="2-主功能選單"><a href="#2-主功能選單" class="headerlink" title="2. 主功能選單"></a>2. 主功能選單</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="2-1-側邊導覽選單"><a href="#2-1-側邊導覽選單" class="headerlink" title="2.1 側邊導覽選單"></a>2.1 側邊導覽選單</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="側邊選單 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-1-1-選單收合展開"><a href="#2-1-1-選單收合展開" class="headerlink" title="2.1.1 選單收合展開"></a>2.1.1 選單收合展開</h3><ul>
+<li><input disabled="" type="checkbox"> 點擊收合動畫</li>
+<li><input disabled="" type="checkbox"> 記住使用者收合狀態<br>備註：</li>
+</ul>
+<h3 id="2-1-2-權限顯示控制"><a href="#2-1-2-權限顯示控制" class="headerlink" title="2.1.2 權限顯示控制"></a>2.1.2 權限顯示控制</h3><ul>
+<li><input disabled="" type="checkbox"> 依角色隱藏選項</li>
+<li><input disabled="" type="checkbox"> 無權限導向處理<br>備註：</li>
+</ul>
+<h2 id="2-2-頂部導覽列"><a href="#2-2-頂部導覽列" class="headerlink" title="2.2 頂部導覽列"></a>2.2 頂部導覽列</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="頂部導覽列 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="2-2-1-通知圖標"><a href="#2-2-1-通知圖標" class="headerlink" title="2.2.1 通知圖標"></a>2.2.1 通知圖標</h3><ul>
+<li><input disabled="" type="checkbox"> 未讀數量標記</li>
+<li><input disabled="" type="checkbox"> 通知下拉面板<br>備註：</li>
+</ul>
+<hr>
+<h1 id="3-列表頁模組"><a href="#3-列表頁模組" class="headerlink" title="3. 列表頁模組"></a>3. 列表頁模組</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
+<h2 id="3-1-資料表格通用元件"><a href="#3-1-資料表格通用元件" class="headerlink" title="3.1 資料表格通用元件"></a>3.1 資料表格通用元件</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="表格 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
+<h3 id="3-1-1-篩選區"><a href="#3-1-1-篩選區" class="headerlink" title="3.1.1 篩選區"></a>3.1.1 篩選區</h3><ul>
+<li><input disabled="" type="checkbox"> 多條件篩選</li>
+<li><input disabled="" type="checkbox"> 重置按鈕<br>備註：</li>
+</ul>
+<h3 id="3-1-2-分頁控制"><a href="#3-1-2-分頁控制" class="headerlink" title="3.1.2 分頁控制"></a>3.1.2 分頁控制</h3><ul>
+<li><input disabled="" type="checkbox"> 頁碼切換</li>
+<li><input disabled="" type="checkbox"> 每頁筆數切換<br>備註：</li>
+</ul>
+<hr>
+<h2 id="狀態定義（可自訂）"><a href="#狀態定義（可自訂）" class="headerlink" title="狀態定義（可自訂）"></a>狀態定義（可自訂）</h2><ul>
+<li>⚪ 待開發</li>
+<li>🟡 進行中</li>
+<li>🟢 完成</li>
+<li>🔴 阻礙 / 待確認</li>
+<li>🟣 審核中</li>
+</ul>
+<h2 id="快速新增一組範本片段"><a href="#快速新增一組範本片段" class="headerlink" title="快速新增一組範本片段"></a>快速新增一組範本片段</h2><figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line"><span class="section">## X.X 頁面名稱</span></span><br><span class="line">UI 稿：</span><br><span class="line">![<span class="string">頁面 UI</span>](<span class="link">https://放圖片URL</span>)</span><br><span class="line">參考文件：[<span class="string">參考連結</span>](<span class="link">https://xxx</span>)</span><br><span class="line"><span class="section">### X.X.X 功能項目</span></span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 1</span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 2</span><br><span class="line">備註：</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>UI</category>
+        <category>APP功能表</category>
+        <category>Code</category>
+        <category>myBlog</category>
+      </categories>
+      <tags>
+        <tag>Todo</tag>
+        <tag>myJob</tag>
+      </tags>
   </entry>
   <entry>
     <title>Hello World</title>
@@ -133,6 +217,11 @@
 
 <p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
 ]]></content>
+  </entry>
+  <entry>
+    <title>我的第一个页面</title>
+    <url>/2021/07/08/my1blog/</url>
+    <content><![CDATA[<h1 id="这是第一个网页"><a href="#这是第一个网页" class="headerlink" title="这是第一个网页"></a>这是第一个网页</h1><h2 id="为什么要写一个网页"><a href="#为什么要写一个网页" class="headerlink" title="为什么要写一个网页"></a>为什么要写一个网页</h2><h2 id="为什么要建立个人网页"><a href="#为什么要建立个人网页" class="headerlink" title="为什么要建立个人网页"></a>为什么要建立个人网页</h2>]]></content>
   </entry>
   <entry>
     <title>筆記帶上頭部元數據(YAML Format) +命名原則</title>
@@ -266,6 +355,46 @@
       </tags>
   </entry>
   <entry>
+    <title>my筆記帶上頭部元數據+命名原則</title>
+    <url>/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87-2-%E5%BE%85%E6%94%B9/</url>
+    <content><![CDATA[<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">aleart（” <span class="title class_">Hello</span> <span class="title class_">World</span>“）</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+
+
+
+
+
+
+<p>以下詢問依據我個人狀況能夠改編職能強化的說名：<br>Q1:你前面提到的最小可跑程式碼骨架，前置三件事（缺一不可）是不是一定要，如果 OpenCode能切換不同模型，我是不是一定要下載 ollama ，<br>擔心我的 PC 筆電跑不動， 我曾經有安裝 LMStudio ， 用比較小的參數來用它。 是否可以在LM-Studio  環境裡用它可瘦身加大效率。 </p>
+<ol>
+<li>裝 Ollama 並執行 ollama pull qwen2.5:7b 與 ollama pull nomic-embed-text 15</li>
+<li>瀏覽器開 <a href="http://localhost:11434/">http://localhost:11434</a> 看到 “Ollama is running” 16 </li>
+<li>pip install langchain langchain-ollama langchain-chroma langchain-text-splitters chromadb</li>
+</ol>
+<hr>
+<p>Q2:我研究知識寫筆記的習慣，與RAG 切割應用關聯,能否直接改良？<br>我經常用到情境，與企業各端點作業，不會寫程式的員工，他們閱讀資料及寫筆記的習慣，與這個雷同，初步KM 累積的分類，來自於筆記。<br>我經常用 everything 工具查檔名及存放路徑，而檔名與路徑，是平時啃資料讀書時累積出來來的筆記，我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄 copy存成 .txt 檔，<br>等我讀懂部分主題，就會結構化的存成 .md 檔，有時檔名上面會寫狀態，例如 什麼是？/抓拍抄 / 初識 /已消化/已發布/已分享/有改寫等，它寫在 YAML裡面的 Status, 其他還有的重點分類 如<br>keyword, Role ，能有關聯+屬性的鏈接，我就會在 Yaml 增加載 Tags 標籤裡面作為未來可以查詢的 keyword。 若Everthing 查詢機率高的關鍵字，就會變成一個重要大類。<br>.<br>包含我讀了千百本書筆記，我經常查到關鍵字，能否累積起來做索引，依照 RAG， LangChain 裡念，我還不知道如何向量建檔或進入GraphDB 的裡念，你能建議我的讀書迭代知識習慣，如何把碎片化的內容，累積出來， 以下是細說我的讀書研究結合工作經驗，“我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄（例如什麼是LangChain, 然後是繼續理解後的筆記，我在檔名就會寫初識==我已經第一層次的認識它，但還有系列的知識我就用 keyword  去記錄並在檔名上呈現我的keyword,  然後就有上百個 .txt==是爬取還沒消化的，.md== 是消化成不同的主題 H1,H2,H3以問題的方式存在筆記，年代久了具有上千百個 .md .txt , .doc或pdf 是圖文配下來的，最終我就會在 everything 裡查關鍵字”，以下是筆記存放的邏輯： 1..txt：原始爬取 / 摘抄，未消化素材（raw）<br>2..md：消化后的结构化笔记，H1/H2/H3、问题导向（核心知识）<br>3..doc / PDF：图文、长报告、参考原文<br>4.文件名自带标记：初識==xxx、关键字标签，本身就是元数据<br>5.Everything：快速定位文件本体（永远保留，作为 “原始仓库入口”）</p>
+<p>Q3:我已經會用 OpenCode+VScode 觀察學習 Github上的 Skill, 也改寫部分簡單的 Python+Vue框架的網頁，個人筆記APP應用，例如用 Hexo建立個人網站，將學習筆記撰寫在 .md 上，如果我 30年經驗，按照主題筆記，轉寫到多個 .md  檔，每個網頁有Tag，類似 Obsidian 的標籤筆記，DataClean 轉成有用的 .md 筆記，依據主題切塊，建立 Tag 關聯， HEXO 部署Git 版本管理，我這樣一系列是不是就可以當作理解 LangChain 的作品，現在已經有很多 Vibe Coding Agent 工具，以企業邊緣地端部署專業知識 RAG 為主的需求來說，用openCode開源項目做半組合的工具界面，是比重新開發一個連接，切換多種大模型的方法效率，我這樣的理解對嗎？</p>
+<p>Q4: 我把閱讀文件的個人與組織需要的小組討論的知識（Team Leader，消化分類，有了共識後的分享，做分層次及分類的檔案存放，不要所有的東西都進資料庫，向量庫，保留雜碎的txt，做日後改寫，它的原則大約是這樣： </p>
+<ol>
+<li>不要把所有 <code>.txt</code> 爬虫原始内容全部强制进向量库：很多是噪声，选择性索引，优先以消化后的 md 为主。</li>
+<li>PDF 如果是扫描图片，先 OCR；OCR 质量差的就只保留在 Everything，不进 RAG。</li>
+<li>向量库和图数据库都只是索引层，<strong>权威正本永远是你本地文件</strong>，定期备份，索引可以重建。</li>
+<li>习惯用文件名放关键字，这个习惯可以保留，同时把关键字放进 frontmatter，供向量和图谱取用，两边兼容。</li>
+</ol>
+<p>如果是這樣的使用習慣描述，我能把這樣的經驗具體描述成我對 RAG/LangChain 的理解嗎？目前這樣  1-100分我的理解及操作可以打幾分？ </p>
+]]></content>
+      <tags>
+        <tag>agile</tag>
+        <tag>PMP</tag>
+        <tag>AI-Engineer</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>好用的Skill介紹-自動剪輯視頻</title>
+    <url>/2026/11/30/%E5%A5%BD%E7%94%A8%E7%9A%84Skill%E4%BB%8B%E7%B4%B9-%E8%87%AA%E5%8B%95%E5%89%AA%E8%BC%AF%E8%A6%96%E9%A0%BB/</url>
+    <content><![CDATA[]]></content>
+  </entry>
+  <entry>
     <title>my我的第一篇 HeXO 寫的文章</title>
     <url>/2026/11/30/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%95%99%E5%AD%B8%E6%96%87%E7%AB%A0/</url>
     <content><![CDATA[<h2 id=""><a href="#" class="headerlink" title=""></a></h2><p>我如何用它  : 指令用法  npx hexo new “我用HEXO寫部落格“  ，要寫標題=title</p>
@@ -312,135 +441,6 @@
         <tag>網站架設</tag>
         <tag>Blog</tag>
         <tag>Hex</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>my筆記帶上頭部元數據+命名原則</title>
-    <url>/2026/12/11/my%E7%AD%86%E8%A8%98%E5%B8%B6%E4%B8%8A%E9%A0%AD%E9%83%A8%E5%85%83%E6%95%B8%E6%93%9A-%E5%91%BD%E5%90%8D%E5%8E%9F%E5%89%87-2-%E5%BE%85%E6%94%B9/</url>
-    <content><![CDATA[<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">aleart（” <span class="title class_">Hello</span> <span class="title class_">World</span>“）</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-
-
-
-
-
-
-<p>以下詢問依據我個人狀況能夠改編職能強化的說名：<br>Q1:你前面提到的最小可跑程式碼骨架，前置三件事（缺一不可）是不是一定要，如果 OpenCode能切換不同模型，我是不是一定要下載 ollama ，<br>擔心我的 PC 筆電跑不動， 我曾經有安裝 LMStudio ， 用比較小的參數來用它。 是否可以在LM-Studio  環境裡用它可瘦身加大效率。 </p>
-<ol>
-<li>裝 Ollama 並執行 ollama pull qwen2.5:7b 與 ollama pull nomic-embed-text 15</li>
-<li>瀏覽器開 <a href="http://localhost:11434/">http://localhost:11434</a> 看到 “Ollama is running” 16 </li>
-<li>pip install langchain langchain-ollama langchain-chroma langchain-text-splitters chromadb</li>
-</ol>
-<hr>
-<p>Q2:我研究知識寫筆記的習慣，與RAG 切割應用關聯,能否直接改良？<br>我經常用到情境，與企業各端點作業，不會寫程式的員工，他們閱讀資料及寫筆記的習慣，與這個雷同，初步KM 累積的分類，來自於筆記。<br>我經常用 everything 工具查檔名及存放路徑，而檔名與路徑，是平時啃資料讀書時累積出來來的筆記，我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄 copy存成 .txt 檔，<br>等我讀懂部分主題，就會結構化的存成 .md 檔，有時檔名上面會寫狀態，例如 什麼是？/抓拍抄 / 初識 /已消化/已發布/已分享/有改寫等，它寫在 YAML裡面的 Status, 其他還有的重點分類 如<br>keyword, Role ，能有關聯+屬性的鏈接，我就會在 Yaml 增加載 Tags 標籤裡面作為未來可以查詢的 keyword。 若Everthing 查詢機率高的關鍵字，就會變成一個重要大類。<br>.<br>包含我讀了千百本書筆記，我經常查到關鍵字，能否累積起來做索引，依照 RAG， LangChain 裡念，我還不知道如何向量建檔或進入GraphDB 的裡念，你能建議我的讀書迭代知識習慣，如何把碎片化的內容，累積出來， 以下是細說我的讀書研究結合工作經驗，“我把讀書心得分類成數個大類，第一次讀的多半是爬取網站或照抄（例如什麼是LangChain, 然後是繼續理解後的筆記，我在檔名就會寫初識==我已經第一層次的認識它，但還有系列的知識我就用 keyword  去記錄並在檔名上呈現我的keyword,  然後就有上百個 .txt==是爬取還沒消化的，.md== 是消化成不同的主題 H1,H2,H3以問題的方式存在筆記，年代久了具有上千百個 .md .txt , .doc或pdf 是圖文配下來的，最終我就會在 everything 裡查關鍵字”，以下是筆記存放的邏輯： 1..txt：原始爬取 / 摘抄，未消化素材（raw）<br>2..md：消化后的结构化笔记，H1/H2/H3、问题导向（核心知识）<br>3..doc / PDF：图文、长报告、参考原文<br>4.文件名自带标记：初識==xxx、关键字标签，本身就是元数据<br>5.Everything：快速定位文件本体（永远保留，作为 “原始仓库入口”）</p>
-<p>Q3:我已經會用 OpenCode+VScode 觀察學習 Github上的 Skill, 也改寫部分簡單的 Python+Vue框架的網頁，個人筆記APP應用，例如用 Hexo建立個人網站，將學習筆記撰寫在 .md 上，如果我 30年經驗，按照主題筆記，轉寫到多個 .md  檔，每個網頁有Tag，類似 Obsidian 的標籤筆記，DataClean 轉成有用的 .md 筆記，依據主題切塊，建立 Tag 關聯， HEXO 部署Git 版本管理，我這樣一系列是不是就可以當作理解 LangChain 的作品，現在已經有很多 Vibe Coding Agent 工具，以企業邊緣地端部署專業知識 RAG 為主的需求來說，用openCode開源項目做半組合的工具界面，是比重新開發一個連接，切換多種大模型的方法效率，我這樣的理解對嗎？</p>
-<p>Q4: 我把閱讀文件的個人與組織需要的小組討論的知識（Team Leader，消化分類，有了共識後的分享，做分層次及分類的檔案存放，不要所有的東西都進資料庫，向量庫，保留雜碎的txt，做日後改寫，它的原則大約是這樣： </p>
-<ol>
-<li>不要把所有 <code>.txt</code> 爬虫原始内容全部强制进向量库：很多是噪声，选择性索引，优先以消化后的 md 为主。</li>
-<li>PDF 如果是扫描图片，先 OCR；OCR 质量差的就只保留在 Everything，不进 RAG。</li>
-<li>向量库和图数据库都只是索引层，<strong>权威正本永远是你本地文件</strong>，定期备份，索引可以重建。</li>
-<li>习惯用文件名放关键字，这个习惯可以保留，同时把关键字放进 frontmatter，供向量和图谱取用，两边兼容。</li>
-</ol>
-<p>如果是這樣的使用習慣描述，我能把這樣的經驗具體描述成我對 RAG/LangChain 的理解嗎？目前這樣  1-100分我的理解及操作可以打幾分？ </p>
-]]></content>
-      <tags>
-        <tag>agile</tag>
-        <tag>PMP</tag>
-        <tag>AI-Engineer</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>好用的Skill介紹-自動剪輯視頻</title>
-    <url>/2026/11/30/%E5%A5%BD%E7%94%A8%E7%9A%84Skill%E4%BB%8B%E7%B4%B9-%E8%87%AA%E5%8B%95%E5%89%AA%E8%BC%AF%E8%A6%96%E9%A0%BB/</url>
-    <content><![CDATA[]]></content>
-  </entry>
-  <entry>
-    <title>TODo-UI 功能開發追踪表</title>
-    <url>/2026/12/14/Todo-BLE%20%E8%97%8D%E7%89%99%E7%86%B1%E6%84%9F%E6%87%89%E6%A8%99%E7%B1%A4%E6%89%93%E5%8D%B0%E7%B6%B2%E9%A0%81%E7%89%88/</url>
-    <content><![CDATA[<h1 id=""><a href="#" class="headerlink" title=""></a></h1><h1 id="UI-與功能表開發追蹤清單"><a href="#UI-與功能表開發追蹤清單" class="headerlink" title="UI 與功能表開發追蹤清單"></a>UI 與功能表開發追蹤清單</h1><blockquote>
-<p>用途：頁面、元件、選單流程、UI 稿、功能開發進度追蹤<br>規則：H1 大模組｜H2 頁面/功能群｜H3 單項功能｜每項可放圖片、參考 URL、待辦狀態</p>
-</blockquote>
-<h2 id="目錄-Index"><a href="#目錄-Index" class="headerlink" title="目錄 Index"></a>目錄 Index</h2><ul>
-<li><a href="#1-%E7%99%BB%E5%85%A5--%E5%B8%B3%E8%99%9F%E6%A8%A1%E7%B5%84">1. 登入 / 帳號模組</a></li>
-<li><a href="#11-%E7%99%BB%E5%85%A5%E9%A0%81">1.1 登入頁</a></li>
-<li><a href="#111-%E5%B8%B3%E5%AF%86%E7%99%BB%E5%85%A5%E8%A1%A8%E5%96%AE">1.1.1 帳密登入表單</a></li>
-<li><a href="#112-%E5%BF%98%E8%A8%98%E5%AF%86%E7%A2%BC%E6%B5%81%E7%A8%8B">1.1.2 忘記密碼流程</a></li>
-<li><a href="#12-%E6%9C%83%E5%93%A1%E8%B3%87%E8%A8%8A%E9%A0%81">1.2 會員資訊頁</a></li>
-<li><a href="#2-%E4%B8%BB%E5%8A%9F%E8%83%BD%E9%81%B8%E5%96%AE">2. 主功能選單</a></li>
-<li><a href="#21-%E5%81%B4%E9%82%8A%E5%B0%8E%E8%A6%BD%E9%81%B8%E5%96%AE">2.1 側邊導覽選單</a></li>
-<li><a href="#211-%E9%81%B8%E5%96%AE%E6%94%B6%E5%90%88%E5%B1%95%E9%96%8B">2.1.1 選單收合/展開</a></li>
-<li><a href="#212-%E6%AC%8A%E9%99%90%E9%A1%AF%E7%A4%BA%E6%8E%A7%E5%88%B6">2.1.2 權限顯示控制</a></li>
-<li><a href="#22-%E9%A0%82%E9%83%A8%E5%B0%8E%E8%A6%BD%E5%88%97">2.2 頂部導覽列</a></li>
-<li><a href="#3-%E5%88%97%E8%A1%A8%E9%A0%81%E6%A8%A1%E7%B5%84">3. 列表頁模組</a></li>
-<li><a href="#31-%E8%B3%87%E6%96%99%E8%A1%A8%E6%A0%BC%E9%80%9A%E7%94%A8%E5%85%83%E4%BB%B6">3.1 資料表格通用元件</a></li>
-<li><a href="#311-%E7%AF%A9%E9%81%B8%E5%8D%80">3.1.1 篩選區</a></li>
-<li><a href="#312-%E5%88%86%E9%A0%81%E6%8E%A7%E5%88%B6">3.1.2 分頁控制</a></li>
-</ul>
-<hr>
-<h1 id="1-登入-帳號模組"><a href="#1-登入-帳號模組" class="headerlink" title="1. 登入 / 帳號模組"></a>1. 登入 / 帳號模組</h1><p>狀態：🟡 開發中｜負責人：｜預計完成：</p>
-<h2 id="1-1-登入頁"><a href="#1-1-登入頁" class="headerlink" title="1.1 登入頁"></a>1.1 登入頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="登入頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
-<h3 id="1-1-1-帳密登入表單"><a href="#1-1-1-帳密登入表單" class="headerlink" title="1.1.1 帳密登入表單"></a>1.1.1 帳密登入表單</h3><ul>
-<li><input disabled="" type="checkbox"> 欄位驗證：帳號格式</li>
-<li><input disabled="" type="checkbox"> 欄位驗證：密碼規則</li>
-<li><input disabled="" type="checkbox"> 錯誤提示樣式</li>
-<li><input disabled="" type="checkbox"> 登入 API 串接<br>備註：</li>
-</ul>
-<h3 id="1-1-2-忘記密碼流程"><a href="#1-1-2-忘記密碼流程" class="headerlink" title="1.1.2 忘記密碼流程"></a>1.1.2 忘記密碼流程</h3><ul>
-<li><input disabled="" type="checkbox"> 輸入信箱送出驗證信</li>
-<li><input disabled="" type="checkbox"> 重設密碼頁面 UI</li>
-<li><input disabled="" type="checkbox"> 重設成功回饋<br>備註：</li>
-</ul>
-<h2 id="1-2-會員資訊頁"><a href="#1-2-會員資訊頁" class="headerlink" title="1.2 會員資訊頁"></a>1.2 會員資訊頁</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="會員資訊頁 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
-<h3 id="1-2-1-基本資料編輯"><a href="#1-2-1-基本資料編輯" class="headerlink" title="1.2.1 基本資料編輯"></a>1.2.1 基本資料編輯</h3><ul>
-<li><input disabled="" type="checkbox"> 讀取個人資料</li>
-<li><input disabled="" type="checkbox"> 表單儲存更新<br>備註：</li>
-</ul>
-<hr>
-<h1 id="2-主功能選單"><a href="#2-主功能選單" class="headerlink" title="2. 主功能選單"></a>2. 主功能選單</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
-<h2 id="2-1-側邊導覽選單"><a href="#2-1-側邊導覽選單" class="headerlink" title="2.1 側邊導覽選單"></a>2.1 側邊導覽選單</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="側邊選單 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
-<h3 id="2-1-1-選單收合展開"><a href="#2-1-1-選單收合展開" class="headerlink" title="2.1.1 選單收合展開"></a>2.1.1 選單收合展開</h3><ul>
-<li><input disabled="" type="checkbox"> 點擊收合動畫</li>
-<li><input disabled="" type="checkbox"> 記住使用者收合狀態<br>備註：</li>
-</ul>
-<h3 id="2-1-2-權限顯示控制"><a href="#2-1-2-權限顯示控制" class="headerlink" title="2.1.2 權限顯示控制"></a>2.1.2 權限顯示控制</h3><ul>
-<li><input disabled="" type="checkbox"> 依角色隱藏選項</li>
-<li><input disabled="" type="checkbox"> 無權限導向處理<br>備註：</li>
-</ul>
-<h2 id="2-2-頂部導覽列"><a href="#2-2-頂部導覽列" class="headerlink" title="2.2 頂部導覽列"></a>2.2 頂部導覽列</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="頂部導覽列 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
-<h3 id="2-2-1-通知圖標"><a href="#2-2-1-通知圖標" class="headerlink" title="2.2.1 通知圖標"></a>2.2.1 通知圖標</h3><ul>
-<li><input disabled="" type="checkbox"> 未讀數量標記</li>
-<li><input disabled="" type="checkbox"> 通知下拉面板<br>備註：</li>
-</ul>
-<hr>
-<h1 id="3-列表頁模組"><a href="#3-列表頁模組" class="headerlink" title="3. 列表頁模組"></a>3. 列表頁模組</h1><p>狀態：⚪ 待開發｜負責人：｜預計完成：</p>
-<h2 id="3-1-資料表格通用元件"><a href="#3-1-資料表格通用元件" class="headerlink" title="3.1 資料表格通用元件"></a>3.1 資料表格通用元件</h2><p>UI 稿：<br><img src="https://放圖片url/" alt="表格 UI"><br>參考文件：<a href="https://xxx/">連結文字</a></p>
-<h3 id="3-1-1-篩選區"><a href="#3-1-1-篩選區" class="headerlink" title="3.1.1 篩選區"></a>3.1.1 篩選區</h3><ul>
-<li><input disabled="" type="checkbox"> 多條件篩選</li>
-<li><input disabled="" type="checkbox"> 重置按鈕<br>備註：</li>
-</ul>
-<h3 id="3-1-2-分頁控制"><a href="#3-1-2-分頁控制" class="headerlink" title="3.1.2 分頁控制"></a>3.1.2 分頁控制</h3><ul>
-<li><input disabled="" type="checkbox"> 頁碼切換</li>
-<li><input disabled="" type="checkbox"> 每頁筆數切換<br>備註：</li>
-</ul>
-<hr>
-<h2 id="狀態定義（可自訂）"><a href="#狀態定義（可自訂）" class="headerlink" title="狀態定義（可自訂）"></a>狀態定義（可自訂）</h2><ul>
-<li>⚪ 待開發</li>
-<li>🟡 進行中</li>
-<li>🟢 完成</li>
-<li>🔴 阻礙 / 待確認</li>
-<li>🟣 審核中</li>
-</ul>
-<h2 id="快速新增一組範本片段"><a href="#快速新增一組範本片段" class="headerlink" title="快速新增一組範本片段"></a>快速新增一組範本片段</h2><figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line"><span class="section">## X.X 頁面名稱</span></span><br><span class="line">UI 稿：</span><br><span class="line">![<span class="string">頁面 UI</span>](<span class="link">https://放圖片URL</span>)</span><br><span class="line">參考文件：[<span class="string">參考連結</span>](<span class="link">https://xxx</span>)</span><br><span class="line"><span class="section">### X.X.X 功能項目</span></span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 1</span><br><span class="line"><span class="bullet">-</span> [ ] 待辦項目 2</span><br><span class="line">備註：</span><br></pre></td></tr></table></figure>
-]]></content>
-      <categories>
-        <category>UI</category>
-        <category>APP功能表</category>
-        <category>Code</category>
-        <category>myBlog</category>
-      </categories>
-      <tags>
-        <tag>Todo</tag>
-        <tag>myJob</tag>
       </tags>
   </entry>
 </search>
