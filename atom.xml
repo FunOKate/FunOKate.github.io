@@ -89,28 +89,6 @@
     <category term="myBlog" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/Code/myBlog/"/>
     <category term="教學" scheme="https://funokate.github.io/tags/%E6%95%99%E5%AD%B8/"/>
     <category term="網站架設" scheme="https://funokate.github.io/tags/%E7%B6%B2%E7%AB%99%E6%9E%B6%E8%A8%AD/"/>
-    <category term="Blog" scheme="https://funokate.github.io/tags/Blog/"/>
-    <content>
-      <![CDATA[<h3 id="直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行"><a href="#直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行" class="headerlink" title="直接測試從 D:\HEXO\myblog\source_posts 改寫 .md 是否可行"></a>直接測試從 D:\HEXO\myblog\source_posts 改寫 .md 是否可行</h3>]]>
-    </content>
-    <id>https://funokate.github.io/2026/11/30/1001-%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/</id>
-    <link href="https://funokate.github.io/2026/11/30/1001-%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/"/>
-    <published>2026-11-30T15:25:04.000Z</published>
-    <summary>
-      <![CDATA[<h3 id="直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行"><a href="#直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行" class="headerlink" title="直接測試從]]>
-    </summary>
-    <title>我用HEXO寫部落格</title>
-    <updated>2026-12-21T12:58:07.113Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Kate Kuo</name>
-    </author>
-    <category term="學習筆記" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/"/>
-    <category term="Code" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/Code/"/>
-    <category term="myBlog" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/Code/myBlog/"/>
-    <category term="教學" scheme="https://funokate.github.io/tags/%E6%95%99%E5%AD%B8/"/>
-    <category term="網站架設" scheme="https://funokate.github.io/tags/%E7%B6%B2%E7%AB%99%E6%9E%B6%E8%A8%AD/"/>
     <category term="tmp模板" scheme="https://funokate.github.io/tags/tmp%E6%A8%A1%E6%9D%BF/"/>
     <content>
       <![CDATA[<h3 id="這是一個-步驟標題"><a href="#這是一個-步驟標題" class="headerlink" title="這是一個 步驟標題"></a>這是一個 步驟標題</h3><table><thead><tr><th align="center">步驟</th><th>重點子標題</th><th>說明短文</th><th>代碼塊</th><th>⚠️ 注意事項 / 常見錯誤</th></tr></thead><tbody><tr><td align="center"><strong>1</strong></td><td>安裝</td><td>說明文字：安裝什麼、前置需求</td><td><code>pip install chromadb</code></td><td>建議先建虛擬環境，避免套件衝突</td></tr><tr><td align="center"><strong>2</strong></td><td>創建客戶端</td><td>說明文字：這一步在做什麼</td><td><code>import chromadb</code><br><code>client = chromadb.Client()</code></td><td>忘 <code>import</code> 會報 <code>NameError</code></td></tr><tr><td align="center"><strong>3</strong></td><td>創建集合 (Collection)</td><td>集合是存儲嵌入、文檔和元數據的地方，會建立索引以實現高效檢索。</td><td><code>collection = client.create_collection(name=&quot;my_collection&quot;)</code></td><td>名稱重複會報錯，可用 <code>get_or_create_collection</code></td></tr><tr><td align="center"><strong>4</strong></td><td>添加文本文檔</td><td>會自動處理嵌入與索引，每個文檔需唯一 ID。</td><td><code>collection.add(ids=[&quot;id1&quot;], documents=[&quot;doc&quot;])</code></td><td><code>ids</code> 與 <code>documents</code> 長度要一致，ID 不可重複</td></tr><tr><td align="center"><strong>5</strong></td><td>查詢集合</td><td>可使用查詢文本查詢集合，回傳 n 個最相似結果。</td><td><code>results = collection.query(query_texts=[&quot;q&quot;], n_results=2)</code></td><td><code>n_results</code> 不能大於集合內總筆數</td></tr><tr><td align="center"><strong>6</strong></td><td>更新與刪除</td><td>說明文字：修改或移除既有資料</td><td><code>collection.update(ids=[&quot;id1&quot;], documents=[&quot;new&quot;])</code></td><td>更新前確認 ID 存在，否則無效果</td></tr><tr><td align="center"><strong>7</strong></td><td>持久化儲存</td><td>說明文字：把資料存到本地磁碟</td><td><code>client = chromadb.PersistentClient(path=&quot;./db&quot;)</code></td><td>指定 <code>path</code> 才會寫入磁碟，否則僅存記憶體</td></tr></tbody></table><blockquote><p><strong>使用重點</strong></p><ul><li><strong>步驟欄</strong>：固定 1～7，不用改。</li><li><strong>重點子標題欄</strong>：填數字旁邊的步驟名稱（例如「安裝」「創建集合」）。</li><li><strong>說明短文欄</strong>：該步驟的簡短說明，可留空。</li><li><strong>代碼塊欄</strong>：表格內無法用三反引號，所以用反引號包單行程式碼；多行用 <code>&lt;br&gt;</code> 換行。</li><li><strong>⚠️ 注意事項 / 常見錯誤欄</strong>：填這一步最容易踩的坑、報錯原因或防呆提醒。</li><li>若某步驟程式碼很長，建議表格只寫一行重點，表格下方再補一個完整 ``` 代碼塊。</li></ul></blockquote><h3 id="這是一個寫步驟流程圖的模板，可以放-‘代碼塊-內文字’"><a href="#這是一個寫步驟流程圖的模板，可以放-‘代碼塊-內文字’" class="headerlink" title="這是一個寫步驟流程圖的模板，可以放 ‘代碼塊+內文字’"></a>這是一個寫步驟流程圖的模板，可以放 ‘代碼塊+內文字’</h3>]]>
@@ -126,6 +104,28 @@
     </summary>
     <title>這是一個寫步驟流程圖的模板，可以放代碼塊+內文字</title>
     <updated>2026-12-21T12:02:24.316Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Kate Kuo</name>
+    </author>
+    <category term="學習筆記" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/"/>
+    <category term="Code" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/Code/"/>
+    <category term="myBlog" scheme="https://funokate.github.io/categories/%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98/Code/myBlog/"/>
+    <category term="教學" scheme="https://funokate.github.io/tags/%E6%95%99%E5%AD%B8/"/>
+    <category term="網站架設" scheme="https://funokate.github.io/tags/%E7%B6%B2%E7%AB%99%E6%9E%B6%E8%A8%AD/"/>
+    <category term="Blog" scheme="https://funokate.github.io/tags/Blog/"/>
+    <content>
+      <![CDATA[<h3 id="直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行"><a href="#直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行" class="headerlink" title="直接測試從 D:\HEXO\myblog\source_posts 改寫 .md 是否可行"></a>直接測試從 D:\HEXO\myblog\source_posts 改寫 .md 是否可行</h3>]]>
+    </content>
+    <id>https://funokate.github.io/2026/11/30/1001-%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/</id>
+    <link href="https://funokate.github.io/2026/11/30/1001-%E6%88%91%E7%94%A8HEXO%E5%AF%AB%E9%83%A8%E8%90%BD%E6%A0%BC/"/>
+    <published>2026-11-30T15:25:04.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行"><a href="#直接測試從-D-HEXO-myblog-source-posts-改寫-md-是否可行" class="headerlink" title="直接測試從]]>
+    </summary>
+    <title>我用HEXO寫部落格</title>
+    <updated>2026-12-21T12:58:07.113Z</updated>
   </entry>
   <entry>
     <author>
